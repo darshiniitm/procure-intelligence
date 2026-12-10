@@ -1,12 +1,15 @@
 import os
 import uuid
 from collections.abc import Iterator
+from typing import Any
 
 import pytest
 from alembic import command
 from alembic.config import Config
 from sqlalchemy import create_engine, text
 from sqlalchemy.engine import Engine
+
+from tests.helpers import SECRET
 
 OWNER_BASE = os.environ.get(
     "TEST_OWNER_URL", "postgresql+psycopg://procure:change-me@localhost:5432"
@@ -45,3 +48,42 @@ def owner_engine() -> Iterator[Engine]:
 def app_url(owner_engine: Engine) -> str:
     host = OWNER_BASE.split("@", 1)[1]
     return f"postgresql+psycopg://procure_app:{APP_PW}@{host}/{owner_engine.url.database}"
+
+
+@pytest.fixture(scope="session")
+def env(owner_engine: Engine, app_url: str, tmp_path_factory: pytest.TempPathFactory) -> Any:
+    """Two ingest tenants (admins) plus a viewer in tenant A; app env pointed at the test DB."""
+    app = create_engine(app_url)
+    people: dict[str, dict[str, str]] = {}
+    with app.begin() as c:
+        for key in ("ingest_a", "ingest_b"):
+            uid = f"user-{key}"
+            c.execute(
+                text('INSERT INTO "user" (id, name, email) VALUES (:i, :n, :e)'),
+                {"i": uid, "n": key, "e": f"{key}@example.com"},
+            )
+            tid, role = c.execute(
+                text("SELECT * FROM claim_signup(:i, :e, :n)"),
+                {"i": uid, "e": f"{key}@example.com", "n": key},
+            ).one()
+            people[key] = {"user_id": uid, "tenant_id": str(tid), "role": role}
+    with owner_engine.begin() as c:
+        c.execute(text("INSERT INTO \"user\" (id, name, email) VALUES ('v1', 'v', 'v@x.com')"))
+        c.execute(
+            text("INSERT INTO membership (tenant_id, user_id, role) VALUES (:t, 'v1', 'viewer')"),
+            {"t": people["ingest_a"]["tenant_id"]},
+        )
+    people["viewer"] = {**people["ingest_a"], "user_id": "v1", "role": "viewer"}
+    os.environ.update(
+        DATABASE_URL=app_url,
+        AUTH_JWT_SECRET=SECRET,
+        STORAGE_ROOT=str(tmp_path_factory.mktemp("files")),
+        BASE_CURRENCY="USD",
+    )
+    from core.config import get_settings
+    from core.db import session
+
+    get_settings.cache_clear()
+    session._engine = None
+    yield people
+    app.dispose()

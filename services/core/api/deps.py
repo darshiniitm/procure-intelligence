@@ -57,3 +57,9 @@ def require_admin(ctx: Annotated[Ctx, Depends(get_ctx)]) -> Ctx:
     if ctx.role != "admin":
         raise HTTPException(403, "admin only")
     return ctx
+
+
+def require_uploader(ctx: Annotated[Ctx, Depends(get_ctx)]) -> Ctx:
+    if ctx.role not in ("admin", "buyer"):
+        raise HTTPException(403, "buyers and admins only")
+    return ctx

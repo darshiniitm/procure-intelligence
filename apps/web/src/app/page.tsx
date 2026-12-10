@@ -1,4 +1,5 @@
 "use client";
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { authClient } from "@/lib/auth-client";
@@ -55,6 +56,9 @@ export default function Home() {
         </button>
       </div>
       <p className="mb-4 text-sm text-gray-600">Your role: {me.role}</p>
+      <a href="/uploads" className="mb-4 block underline">
+        Spend files
+      </a>
       <h2 className="mb-2 font-medium">Members</h2>
       <ul className="mb-6">
         {members.map((m) => (

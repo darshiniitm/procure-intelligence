@@ -14,7 +14,7 @@ services:
 
   migrate:
     build: ./services/core
-    command: ["alembic", "upgrade", "head"]
+    command: ["sh", "-c", "alembic upgrade head && python -m core.db.sync_role"]
     environment:
       MIGRATION_DATABASE_URL: "${MIGRATION_DATABASE_URL}"
       APP_DB_PASSWORD: "${APP_DB_PASSWORD}"
@@ -26,6 +26,9 @@ services:
     environment:
       DATABASE_URL: "${DATABASE_URL}"
       AUTH_JWT_SECRET: "${AUTH_JWT_SECRET}"
+      STORAGE_ROOT: /data/files
+      BASE_CURRENCY: "${BASE_CURRENCY:-USD}"
+    volumes: [files:/data/files]
     depends_on:
       db: { condition: service_healthy }
       migrate: { condition: service_completed_successfully }
@@ -38,7 +41,16 @@ services:
   worker:
     build: ./services/core
     command: ["python", "-m", "worker.main"]
-    environment: { DATABASE_URL: "${DATABASE_URL}" }
+    environment:
+      DATABASE_URL: "${DATABASE_URL}"
+      STORAGE_ROOT: /data/files
+      BASE_CURRENCY: "${BASE_CURRENCY:-USD}"
+      OLLAMA_HOST: "${OLLAMA_HOST:-https://ollama.com}"
+      OLLAMA_API_KEY: "${OLLAMA_API_KEY:-}"
+      LLM_MODEL_FAST: "${LLM_MODEL_FAST:-}"
+      LLM_MODEL_STRONG: "${LLM_MODEL_STRONG:-}"
+      EMBED_MODEL: "${EMBED_MODEL:-}"
+    volumes: [files:/data/files]
     depends_on:
       db: { condition: service_healthy }
       migrate: { condition: service_completed_successfully }
@@ -73,3 +85,4 @@ services:
 
 volumes:
   pgdata:
+  files:

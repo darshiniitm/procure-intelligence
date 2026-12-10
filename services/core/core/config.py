@@ -15,6 +15,9 @@ class Settings(BaseSettings):
     embed_model: str = ""
     llm_timeout_s: float = 60.0
     llm_min_interval_s: float = 0.0
+    storage_root: str = "./.data/files"
+    base_currency: str = "USD"
+    max_upload_bytes: int = 50 * 1024 * 1024
     heartbeat_interval_s: int = 15
     heartbeat_max_age_s: int = 60
 
