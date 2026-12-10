@@ -1,0 +1,23 @@
+repos:
+  - repo: local
+    hooks:
+      - id: ruff
+        name: ruff
+        entry: bash -c 'cd services/core && uv run ruff check . && uv run ruff format --check .'
+        language: system
+        pass_filenames: false
+      - id: mypy
+        name: mypy
+        entry: bash -c 'cd services/core && uv run mypy core api worker'
+        language: system
+        pass_filenames: false
+      - id: eslint
+        name: eslint
+        entry: bash -c 'cd apps/web && pnpm lint'
+        language: system
+        pass_filenames: false
+      - id: prettier
+        name: prettier
+        entry: bash -c 'cd apps/web && pnpm format'
+        language: system
+        pass_filenames: false

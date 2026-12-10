@@ -1,0 +1,9 @@
+services:
+  db:
+    ports: ["5432:5432"]
+  api:
+    ports: ["8000:8000"]
+    command: ["uvicorn", "api.main:app", "--host", "0.0.0.0", "--port", "8000", "--reload"]
+    volumes: ["./services/core/core:/app/core", "./services/core/api:/app/api"]
+  web:
+    ports: ["3000:3000"]
