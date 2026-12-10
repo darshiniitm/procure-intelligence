@@ -8,6 +8,13 @@ class Settings(BaseSettings):
 
     database_url: str = "postgresql+psycopg://procure:procure@localhost:5432/procure"
     auth_jwt_secret: str = ""
+    ollama_host: str = "https://ollama.com"
+    ollama_api_key: str = ""
+    llm_model_fast: str = ""
+    llm_model_strong: str = ""
+    embed_model: str = ""
+    llm_timeout_s: float = 60.0
+    llm_min_interval_s: float = 0.0
     heartbeat_interval_s: int = 15
     heartbeat_max_age_s: int = 60
 
