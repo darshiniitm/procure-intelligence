@@ -3,6 +3,7 @@ COPY --from=ghcr.io/astral-sh/uv:0.13.6 /uv /usr/local/bin/uv
 WORKDIR /app
 COPY pyproject.toml uv.lock ./
 RUN uv sync --frozen --no-dev --no-install-project
+COPY alembic.ini ./
 COPY core ./core
 COPY api ./api
 COPY worker ./worker

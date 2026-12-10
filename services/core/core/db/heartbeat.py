@@ -4,17 +4,9 @@ from sqlalchemy import text
 
 from core.db.session import get_engine
 
-_ENSURE = """
-CREATE TABLE IF NOT EXISTS worker_heartbeat (
-    worker_id text PRIMARY KEY,
-    beat_at timestamptz NOT NULL
-)
-"""
-
 
 def beat(worker_id: str) -> None:
     with get_engine().begin() as conn:
-        conn.execute(text(_ENSURE))
         conn.execute(
             text(
                 "INSERT INTO worker_heartbeat (worker_id, beat_at) VALUES (:w, :t) "
