@@ -56,6 +56,9 @@ export default function Home() {
         </button>
       </div>
       <p className="mb-4 text-sm text-gray-600">Your role: {me.role}</p>
+      <a href="/dashboards" className="mb-4 block underline">
+        Spend dashboards
+      </a>
       <a href="/uploads" className="mb-4 block underline">
         Spend files
       </a>
