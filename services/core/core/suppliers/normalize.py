@@ -150,7 +150,7 @@ def normalize_suppliers(
     new = [c for c in groups if c not in assigned]
 
     vecs: dict[str, list[float]] = {}
-    if new and llm is not None and s.embed_model:
+    if new and llm is not None:
         try:
             for i in range(0, len(new), BATCH):
                 chunk = new[i : i + BATCH]
