@@ -1,0 +1,35 @@
+{
+ "id": "A-114",
+ "coordinates": {
+  "question": "drill",
+  "category": "unknown",
+  "data_shape": "no_dates",
+  "date_range": "none",
+  "business_unit": "none",
+  "limit": "n/a",
+  "level": "n/a",
+  "threshold": "n/a",
+  "item_choice": "n/a",
+  "drill_by": "file",
+  "export_view": "n/a"
+ },
+ "request": {
+  "shape": "no_dates",
+  "question": "drill",
+  "filters": {
+   "category": "99.99.99"
+  },
+  "args": {},
+  "target": {
+   "file": "a.csv"
+  },
+  "export_view": null,
+  "notes": []
+ },
+ "golden": {
+  "total_lines": 0,
+  "total_amount": 0.0,
+  "lines": [],
+  "first_source": null
+ }
+}

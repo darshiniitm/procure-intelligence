@@ -1,0 +1,38 @@
+{
+ "id": "A-088",
+ "coordinates": {
+  "question": "drill",
+  "data_shape": "no_dates",
+  "date_range": "single_day",
+  "business_unit": "unassigned",
+  "category": "l3",
+  "limit": "n/a",
+  "level": "n/a",
+  "threshold": "n/a",
+  "item_choice": "n/a",
+  "drill_by": "month",
+  "export_view": "n/a"
+ },
+ "request": {
+  "shape": "no_dates",
+  "question": "drill",
+  "filters": {
+   "date_from": "2025-02-01",
+   "date_to": "2025-02-01",
+   "business_unit": "(none)",
+   "category": "30.10.10"
+  },
+  "args": {},
+  "target": {
+   "month": "2025-02"
+  },
+  "export_view": null,
+  "notes": []
+ },
+ "golden": {
+  "total_lines": 0,
+  "total_amount": 0.0,
+  "lines": [],
+  "first_source": null
+ }
+}

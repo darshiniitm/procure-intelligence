@@ -1,0 +1,48 @@
+{
+ "id": "A-056",
+ "coordinates": {
+  "question": "tail",
+  "data_shape": "dominant",
+  "date_range": "inside",
+  "business_unit": "unassigned",
+  "category": "l1",
+  "limit": "n/a",
+  "level": "n/a",
+  "threshold": "default",
+  "item_choice": "n/a",
+  "drill_by": "n/a",
+  "export_view": "n/a"
+ },
+ "request": {
+  "shape": "dominant",
+  "question": "tail",
+  "filters": {
+   "date_from": "2025-04-14",
+   "date_to": "2025-10-06",
+   "business_unit": "(none)",
+   "category": "50"
+  },
+  "args": {
+   "threshold": 0.8
+  },
+  "target": {},
+  "export_view": null,
+  "notes": []
+ },
+ "golden": {
+  "threshold": 0.8,
+  "suppliers": 1,
+  "tail_suppliers": 0,
+  "tail_amount": 0,
+  "tail_share": 0.0,
+  "rows": [
+   {
+    "supplier_name": "Giant Corp",
+    "amount": 3916.8,
+    "lines": 1,
+    "cum_share": 1.0,
+    "is_tail": false
+   }
+  ]
+ }
+}

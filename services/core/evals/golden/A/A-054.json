@@ -1,0 +1,47 @@
+{
+ "id": "A-054",
+ "coordinates": {
+  "question": "tail",
+  "data_shape": "many",
+  "date_range": "single_day",
+  "business_unit": "none",
+  "category": "unclassified",
+  "limit": "n/a",
+  "level": "n/a",
+  "threshold": "high",
+  "item_choice": "n/a",
+  "drill_by": "n/a",
+  "export_view": "n/a"
+ },
+ "request": {
+  "shape": "many",
+  "question": "tail",
+  "filters": {
+   "date_from": "2025-03-03",
+   "date_to": "2025-03-03",
+   "category": "UNCLASSIFIED"
+  },
+  "args": {
+   "threshold": 0.95
+  },
+  "target": {},
+  "export_view": null,
+  "notes": []
+ },
+ "golden": {
+  "threshold": 0.95,
+  "suppliers": 1,
+  "tail_suppliers": 0,
+  "tail_amount": 0,
+  "tail_share": 0.0,
+  "rows": [
+   {
+    "supplier_name": "=SUM(A1) Traders",
+    "amount": 5.93,
+    "lines": 1,
+    "cum_share": 1.0,
+    "is_tail": false
+   }
+  ]
+ }
+}

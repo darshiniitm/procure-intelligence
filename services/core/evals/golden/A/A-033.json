@@ -1,0 +1,34 @@
+{
+ "id": "A-033",
+ "coordinates": {
+  "question": "count",
+  "data_shape": "multi_currency",
+  "date_range": "none",
+  "business_unit": "odd_chars",
+  "category": "unclassified",
+  "limit": "n/a",
+  "level": "l3",
+  "threshold": "n/a",
+  "item_choice": "n/a",
+  "drill_by": "n/a",
+  "export_view": "n/a"
+ },
+ "request": {
+  "shape": "multi_currency",
+  "question": "count",
+  "filters": {
+   "business_unit": "Lab \"North\"; 5% é",
+   "category": "UNCLASSIFIED"
+  },
+  "args": {
+   "level": 3
+  },
+  "target": {},
+  "export_view": null,
+  "notes": []
+ },
+ "golden": {
+  "level": 3,
+  "rows": []
+ }
+}

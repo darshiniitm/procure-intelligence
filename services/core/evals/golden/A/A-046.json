@@ -1,0 +1,51 @@
+{
+ "id": "A-046",
+ "coordinates": {
+  "question": "trend",
+  "data_shape": "multi_currency",
+  "date_range": "inside",
+  "business_unit": "with_data",
+  "category": "l3",
+  "limit": "n/a",
+  "level": "n/a",
+  "threshold": "n/a",
+  "item_choice": "one_supplier",
+  "drill_by": "n/a",
+  "export_view": "n/a"
+ },
+ "request": {
+  "shape": "multi_currency",
+  "question": "trend",
+  "filters": {
+   "date_from": "2025-03-26",
+   "date_to": "2025-10-08",
+   "business_unit": "Plant 1",
+   "category": "50.20.10"
+  },
+  "args": {
+   "item_key": "forklift service"
+  },
+  "target": {},
+  "export_view": null,
+  "notes": []
+ },
+ "golden": {
+  "item_key": "forklift service",
+  "rows": [
+   {
+    "month": "2025-03",
+    "supplier_name": "Delta Tools",
+    "unit_price": 247.2,
+    "quantity": 31.0,
+    "lines": 1
+   },
+   {
+    "month": "2025-09",
+    "supplier_name": "Delta Tools",
+    "unit_price": 266.98,
+    "quantity": 27.0,
+    "lines": 1
+   }
+  ]
+ }
+}

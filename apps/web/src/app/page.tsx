@@ -56,6 +56,11 @@ export default function Home() {
         </button>
       </div>
       <p className="mb-4 text-sm text-gray-600">Your role: {me.role}</p>
+      {me.role === "admin" && (
+        <a href="/eval" className="mb-4 block underline">
+          Rate evaluation results
+        </a>
+      )}
       <a href="/dashboards" className="mb-4 block underline">
         Spend dashboards
       </a>

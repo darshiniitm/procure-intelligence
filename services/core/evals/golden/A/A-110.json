@@ -1,0 +1,34 @@
+{
+ "id": "A-110",
+ "coordinates": {
+  "question": "count",
+  "date_range": "reversed",
+  "data_shape": "unclassified",
+  "business_unit": "none",
+  "category": "none",
+  "limit": "n/a",
+  "level": "l2",
+  "threshold": "n/a",
+  "item_choice": "n/a",
+  "drill_by": "n/a",
+  "export_view": "n/a"
+ },
+ "request": {
+  "shape": "unclassified",
+  "question": "count",
+  "filters": {
+   "date_from": "2025-12-26",
+   "date_to": "2025-01-05"
+  },
+  "args": {
+   "level": 2
+  },
+  "target": {},
+  "export_view": null,
+  "notes": []
+ },
+ "golden": {
+  "level": 2,
+  "rows": []
+ }
+}

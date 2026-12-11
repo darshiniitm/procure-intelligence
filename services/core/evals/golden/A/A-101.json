@@ -1,0 +1,58 @@
+{
+ "id": "A-101",
+ "coordinates": {
+  "question": "export",
+  "data_shape": "no_dates",
+  "date_range": "to_only",
+  "business_unit": "odd_chars",
+  "category": "l2",
+  "limit": "n/a",
+  "level": "n/a",
+  "threshold": "n/a",
+  "item_choice": "n/a",
+  "drill_by": "n/a",
+  "export_view": "trend"
+ },
+ "request": {
+  "shape": "no_dates",
+  "question": "export",
+  "filters": {
+   "date_to": "2025-07-20",
+   "business_unit": "Lab \"North\"; 5% é",
+   "category": "40.10"
+  },
+  "args": {
+   "item_key": "hydraulic oil 20l"
+  },
+  "target": {},
+  "export_view": "trend",
+  "notes": []
+ },
+ "golden": {
+  "view": "trend",
+  "columns": [
+   "month",
+   "supplier_name",
+   "unit_price",
+   "quantity",
+   "lines"
+  ],
+  "rows": [
+   {
+    "month": "2025-01",
+    "supplier_name": "Evergreen Oils",
+    "unit_price": 60.32,
+    "quantity": 43.0,
+    "lines": 1
+   },
+   {
+    "month": "2025-06",
+    "supplier_name": "Café Müller GmbH",
+    "unit_price": 58.0,
+    "quantity": 166.0,
+    "lines": 1
+   }
+  ],
+  "expect_header_when_empty": true
+ }
+}

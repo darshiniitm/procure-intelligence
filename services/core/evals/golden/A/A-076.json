@@ -1,0 +1,37 @@
+{
+ "id": "A-076",
+ "coordinates": {
+  "question": "summary",
+  "data_shape": "one_month",
+  "date_range": "from_only",
+  "business_unit": "unassigned",
+  "category": "none",
+  "limit": "n/a",
+  "level": "n/a",
+  "threshold": "n/a",
+  "item_choice": "n/a",
+  "drill_by": "n/a",
+  "export_view": "n/a"
+ },
+ "request": {
+  "shape": "one_month",
+  "question": "summary",
+  "filters": {
+   "date_from": "2025-05-14",
+   "business_unit": "(none)"
+  },
+  "args": {},
+  "target": {},
+  "export_view": null,
+  "notes": []
+ },
+ "golden": {
+  "total": 1686.05,
+  "lines": 4,
+  "suppliers": 2,
+  "categories": 4,
+  "unclassified": 0.0,
+  "first_date": "2025-05-17",
+  "last_date": "2025-05-28"
+ }
+}

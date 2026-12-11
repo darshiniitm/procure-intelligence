@@ -1,0 +1,45 @@
+{
+ "id": "A-083",
+ "coordinates": {
+  "question": "drill",
+  "data_shape": "long_tail",
+  "date_range": "from_only",
+  "business_unit": "odd_chars",
+  "category": "none",
+  "limit": "n/a",
+  "level": "n/a",
+  "threshold": "n/a",
+  "item_choice": "n/a",
+  "drill_by": "item",
+  "export_view": "n/a"
+ },
+ "request": {
+  "shape": "long_tail",
+  "question": "drill",
+  "filters": {
+   "date_from": "2025-05-14",
+   "business_unit": "Lab \"North\"; 5% é"
+  },
+  "args": {},
+  "target": {
+   "item": "printer paper a4"
+  },
+  "export_view": null,
+  "notes": []
+ },
+ "golden": {
+  "total_lines": 2,
+  "total_amount": 918.03,
+  "lines": [
+   "b.csv|row 21",
+   "b.csv|row 9"
+  ],
+  "first_source": {
+   "filename": "b.csv",
+   "row_ref": "row 21",
+   "supplier": "Alpha Mega",
+   "item": "printer paper a4",
+   "amount_base": 862.0
+  }
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "id": "A-047",
+ "coordinates": {
+  "question": "trend",
+  "data_shape": "credit_notes",
+  "date_range": "none",
+  "business_unit": "none",
+  "category": "unclassified",
+  "limit": "n/a",
+  "level": "n/a",
+  "threshold": "n/a",
+  "item_choice": "several_suppliers",
+  "drill_by": "n/a",
+  "export_view": "n/a"
+ },
+ "request": {
+  "shape": "credit_notes",
+  "question": "trend",
+  "filters": {
+   "category": "UNCLASSIFIED"
+  },
+  "args": {
+   "item_key": "cable tie 300mm"
+  },
+  "target": {},
+  "export_view": null,
+  "notes": []
+ },
+ "golden": {
+  "item_key": "cable tie 300mm",
+  "rows": [
+   {
+    "month": "2025-06",
+    "supplier_name": "Falcon Logistics",
+    "unit_price": 0.06,
+    "quantity": 60.0,
+    "lines": 1
+   }
+  ]
+ }
+}

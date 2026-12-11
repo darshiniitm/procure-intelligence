@@ -1,0 +1,34 @@
+{
+ "id": "A-042",
+ "coordinates": {
+  "question": "trend",
+  "data_shape": "ties",
+  "date_range": "from_only",
+  "business_unit": "odd_chars",
+  "category": "none",
+  "limit": "n/a",
+  "level": "n/a",
+  "threshold": "n/a",
+  "item_choice": "several_suppliers",
+  "drill_by": "n/a",
+  "export_view": "n/a"
+ },
+ "request": {
+  "shape": "ties",
+  "question": "trend",
+  "filters": {
+   "date_from": "2025-02-11",
+   "business_unit": "Lab \"North\"; 5% é"
+  },
+  "args": {
+   "item_key": "pallet wrap 500mm"
+  },
+  "target": {},
+  "export_view": null,
+  "notes": []
+ },
+ "golden": {
+  "item_key": "pallet wrap 500mm",
+  "rows": []
+ }
+}

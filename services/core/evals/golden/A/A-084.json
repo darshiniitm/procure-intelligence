@@ -1,0 +1,48 @@
+{
+ "id": "A-084",
+ "coordinates": {
+  "question": "drill",
+  "data_shape": "unclassified",
+  "date_range": "to_only",
+  "business_unit": "odd_chars",
+  "category": "none",
+  "limit": "n/a",
+  "level": "n/a",
+  "threshold": "n/a",
+  "item_choice": "n/a",
+  "drill_by": "file",
+  "export_view": "n/a"
+ },
+ "request": {
+  "shape": "unclassified",
+  "question": "drill",
+  "filters": {
+   "date_to": "2025-08-08",
+   "business_unit": "Lab \"North\"; 5% é"
+  },
+  "args": {},
+  "target": {
+   "file": "a.csv"
+  },
+  "export_view": null,
+  "notes": []
+ },
+ "golden": {
+  "total_lines": 5,
+  "total_amount": 40074.6,
+  "lines": [
+   "a.csv|row 3",
+   "a.csv|row 6",
+   "a.csv|row 18",
+   "a.csv|row 17",
+   "a.csv|row 15"
+  ],
+  "first_source": {
+   "filename": "a.csv",
+   "row_ref": "row 3",
+   "supplier": "Café Müller GmbH",
+   "item": "hydraulic oil 20l",
+   "amount_base": 9454.0
+  }
+ }
+}

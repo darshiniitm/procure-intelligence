@@ -1,0 +1,36 @@
+{
+ "id": "A-019",
+ "coordinates": {
+  "question": "top",
+  "data_shape": "unclassified",
+  "date_range": "to_only",
+  "business_unit": "with_data",
+  "category": "l3",
+  "limit": "one",
+  "level": "n/a",
+  "threshold": "n/a",
+  "item_choice": "n/a",
+  "drill_by": "n/a",
+  "export_view": "n/a"
+ },
+ "request": {
+  "shape": "unclassified",
+  "question": "top",
+  "filters": {
+   "date_to": "2025-08-08",
+   "business_unit": "Lab \"North\"; 5% é",
+   "category": "10.10.10"
+  },
+  "args": {
+   "limit": 1
+  },
+  "target": {},
+  "export_view": null,
+  "notes": []
+ },
+ "golden": {
+  "limit": 1,
+  "rows": [],
+  "full": []
+ }
+}

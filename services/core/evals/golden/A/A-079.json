@@ -1,0 +1,43 @@
+{
+ "id": "A-079",
+ "coordinates": {
+  "question": "drill",
+  "data_shape": "one_supplier",
+  "date_range": "single_day",
+  "business_unit": "none",
+  "category": "l1",
+  "limit": "n/a",
+  "level": "n/a",
+  "threshold": "n/a",
+  "item_choice": "n/a",
+  "drill_by": "all",
+  "export_view": "n/a"
+ },
+ "request": {
+  "shape": "one_supplier",
+  "question": "drill",
+  "filters": {
+   "date_from": "2025-09-03",
+   "date_to": "2025-09-03",
+   "category": "40"
+  },
+  "args": {},
+  "target": {},
+  "export_view": null,
+  "notes": []
+ },
+ "golden": {
+  "total_lines": 1,
+  "total_amount": 4060.0,
+  "lines": [
+   "a.csv|row 7"
+  ],
+  "first_source": {
+   "filename": "a.csv",
+   "row_ref": "row 7",
+   "supplier": "Solo Supply Co",
+   "item": "hydraulic oil 20l",
+   "amount_base": 4060.0
+  }
+ }
+}

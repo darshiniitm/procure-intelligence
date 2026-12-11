@@ -1,0 +1,259 @@
+{
+ "id": "A-001",
+ "coordinates": {
+  "question": "tree",
+  "data_shape": "one_supplier",
+  "date_range": "none",
+  "business_unit": "none",
+  "category": "none",
+  "limit": "n/a",
+  "level": "n/a",
+  "threshold": "n/a",
+  "item_choice": "n/a",
+  "drill_by": "n/a",
+  "export_view": "n/a"
+ },
+ "request": {
+  "shape": "one_supplier",
+  "question": "tree",
+  "filters": {},
+  "args": {},
+  "target": {},
+  "export_view": null,
+  "notes": []
+ },
+ "golden": {
+  "rows": [
+   {
+    "code": "50",
+    "name": "Logistics & Transportation",
+    "level": 1,
+    "parent_code": null,
+    "amount": 243840.0,
+    "lines": 10,
+    "suppliers": 1,
+    "share": 0.816367
+   },
+   {
+    "code": "40",
+    "name": "Maintenance, Repair & Operations",
+    "level": 1,
+    "parent_code": null,
+    "amount": 45313.66,
+    "lines": 8,
+    "suppliers": 1,
+    "share": 0.151708
+   },
+   {
+    "code": "10",
+    "name": "Raw Materials",
+    "level": 1,
+    "parent_code": null,
+    "amount": 6089.8,
+    "lines": 8,
+    "suppliers": 1,
+    "share": 0.020388
+   },
+   {
+    "code": "60",
+    "name": "Energy & Utilities",
+    "level": 1,
+    "parent_code": null,
+    "amount": 2095.1,
+    "lines": 4,
+    "suppliers": 1,
+    "share": 0.007014
+   },
+   {
+    "code": "20",
+    "name": "Components & Parts",
+    "level": 1,
+    "parent_code": null,
+    "amount": 684.8,
+    "lines": 3,
+    "suppliers": 1,
+    "share": 0.002293
+   },
+   {
+    "code": "30",
+    "name": "Packaging",
+    "level": 1,
+    "parent_code": null,
+    "amount": 583.3,
+    "lines": 5,
+    "suppliers": 1,
+    "share": 0.001953
+   },
+   {
+    "code": "UNCLASSIFIED",
+    "name": "(unclassified)",
+    "level": 1,
+    "parent_code": null,
+    "amount": 82.4,
+    "lines": 2,
+    "suppliers": 1,
+    "share": 0.000276
+   },
+   {
+    "code": "50.20",
+    "name": "Warehousing & Courier",
+    "level": 2,
+    "parent_code": "50",
+    "amount": 243840.0,
+    "lines": 10,
+    "suppliers": 1,
+    "share": 0.816367
+   },
+   {
+    "code": "40.10",
+    "name": "Tools & Equipment",
+    "level": 2,
+    "parent_code": "40",
+    "amount": 45298.0,
+    "lines": 5,
+    "suppliers": 1,
+    "share": 0.151656
+   },
+   {
+    "code": "10.30",
+    "name": "Other Raw Materials",
+    "level": 2,
+    "parent_code": "10",
+    "amount": 5875.0,
+    "lines": 4,
+    "suppliers": 1,
+    "share": 0.019669
+   },
+   {
+    "code": "60.20",
+    "name": "Power & Water",
+    "level": 2,
+    "parent_code": "60",
+    "amount": 2095.1,
+    "lines": 4,
+    "suppliers": 1,
+    "share": 0.007014
+   },
+   {
+    "code": "20.20",
+    "name": "Electrical & Electronic Components",
+    "level": 2,
+    "parent_code": "20",
+    "amount": 684.8,
+    "lines": 3,
+    "suppliers": 1,
+    "share": 0.002293
+   },
+   {
+    "code": "30.10",
+    "name": "Primary Packaging",
+    "level": 2,
+    "parent_code": "30",
+    "amount": 583.3,
+    "lines": 5,
+    "suppliers": 1,
+    "share": 0.001953
+   },
+   {
+    "code": "10.10",
+    "name": "Metals",
+    "level": 2,
+    "parent_code": "10",
+    "amount": 214.8,
+    "lines": 4,
+    "suppliers": 1,
+    "share": 0.000719
+   },
+   {
+    "code": "40.30",
+    "name": "Repair Services",
+    "level": 2,
+    "parent_code": "40",
+    "amount": 15.66,
+    "lines": 3,
+    "suppliers": 1,
+    "share": 5.2e-05
+   },
+   {
+    "code": "50.20.10",
+    "name": "Warehousing",
+    "level": 3,
+    "parent_code": "50.20",
+    "amount": 243840.0,
+    "lines": 10,
+    "suppliers": 1,
+    "share": 0.816367
+   },
+   {
+    "code": "40.10.10",
+    "name": "Hand & Power Tools",
+    "level": 3,
+    "parent_code": "40.10",
+    "amount": 45298.0,
+    "lines": 5,
+    "suppliers": 1,
+    "share": 0.151656
+   },
+   {
+    "code": "10.30.10",
+    "name": "Wood & Paper",
+    "level": 3,
+    "parent_code": "10.30",
+    "amount": 5875.0,
+    "lines": 4,
+    "suppliers": 1,
+    "share": 0.019669
+   },
+   {
+    "code": "60.20.10",
+    "name": "Electricity",
+    "level": 3,
+    "parent_code": "60.20",
+    "amount": 2095.1,
+    "lines": 4,
+    "suppliers": 1,
+    "share": 0.007014
+   },
+   {
+    "code": "20.20.10",
+    "name": "Cables & Wiring",
+    "level": 3,
+    "parent_code": "20.20",
+    "amount": 684.8,
+    "lines": 3,
+    "suppliers": 1,
+    "share": 0.002293
+   },
+   {
+    "code": "30.10.10",
+    "name": "Bottles & Containers",
+    "level": 3,
+    "parent_code": "30.10",
+    "amount": 583.3,
+    "lines": 5,
+    "suppliers": 1,
+    "share": 0.001953
+   },
+   {
+    "code": "10.10.10",
+    "name": "Steel & Iron",
+    "level": 3,
+    "parent_code": "10.10",
+    "amount": 214.8,
+    "lines": 4,
+    "suppliers": 1,
+    "share": 0.000719
+   },
+   {
+    "code": "40.30.10",
+    "name": "Equipment Repair",
+    "level": 3,
+    "parent_code": "40.30",
+    "amount": 15.66,
+    "lines": 3,
+    "suppliers": 1,
+    "share": 5.2e-05
+   }
+  ]
+ }
+}

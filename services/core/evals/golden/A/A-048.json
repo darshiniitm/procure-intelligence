@@ -1,0 +1,43 @@
+{
+ "id": "A-048",
+ "coordinates": {
+  "question": "trend",
+  "data_shape": "zero_qty",
+  "date_range": "inside",
+  "business_unit": "with_data",
+  "category": "none",
+  "limit": "n/a",
+  "level": "n/a",
+  "threshold": "n/a",
+  "item_choice": "one_month",
+  "drill_by": "n/a",
+  "export_view": "n/a"
+ },
+ "request": {
+  "shape": "zero_qty",
+  "question": "trend",
+  "filters": {
+   "date_from": "2025-03-18",
+   "date_to": "2025-10-11",
+   "business_unit": "Lab \"North\"; 5% é"
+  },
+  "args": {
+   "item_key": "hex bolt m8"
+  },
+  "target": {},
+  "export_view": null,
+  "notes": []
+ },
+ "golden": {
+  "item_key": "hex bolt m8",
+  "rows": [
+   {
+    "month": "2025-10",
+    "supplier_name": "Acme Fasteners",
+    "unit_price": 0.41,
+    "quantity": 114.0,
+    "lines": 1
+   }
+  ]
+ }
+}

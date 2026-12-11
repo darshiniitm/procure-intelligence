@@ -1,0 +1,73 @@
+{
+ "id": "A-055",
+ "coordinates": {
+  "question": "tail",
+  "data_shape": "ties",
+  "date_range": "none",
+  "business_unit": "with_data",
+  "category": "none",
+  "limit": "n/a",
+  "level": "n/a",
+  "threshold": "low",
+  "item_choice": "n/a",
+  "drill_by": "n/a",
+  "export_view": "n/a"
+ },
+ "request": {
+  "shape": "ties",
+  "question": "tail",
+  "filters": {
+   "business_unit": "Plant 1"
+  },
+  "args": {
+   "threshold": 0.5
+  },
+  "target": {},
+  "export_view": null,
+  "notes": []
+ },
+ "golden": {
+  "threshold": 0.5,
+  "suppliers": 5,
+  "tail_suppliers": 2,
+  "tail_amount": 1250.0,
+  "tail_share": 0.2941,
+  "rows": [
+   {
+    "supplier_name": "Tie A",
+    "amount": 1000.0,
+    "lines": 1,
+    "cum_share": 0.235294,
+    "is_tail": false
+   },
+   {
+    "supplier_name": "Tie B",
+    "amount": 1000.0,
+    "lines": 1,
+    "cum_share": 0.470588,
+    "is_tail": false
+   },
+   {
+    "supplier_name": "Tie C",
+    "amount": 1000.0,
+    "lines": 1,
+    "cum_share": 0.705882,
+    "is_tail": false
+   },
+   {
+    "supplier_name": "Tie D",
+    "amount": 1000.0,
+    "lines": 1,
+    "cum_share": 0.941176,
+    "is_tail": true
+   },
+   {
+    "supplier_name": "Small X",
+    "amount": 250.0,
+    "lines": 1,
+    "cum_share": 1.0,
+    "is_tail": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "id": "A-108",
+ "coordinates": {
+  "question": "count",
+  "category": "unknown",
+  "data_shape": "dominant",
+  "date_range": "none",
+  "business_unit": "none",
+  "limit": "n/a",
+  "level": "l3",
+  "threshold": "n/a",
+  "item_choice": "n/a",
+  "drill_by": "n/a",
+  "export_view": "n/a"
+ },
+ "request": {
+  "shape": "dominant",
+  "question": "count",
+  "filters": {
+   "category": "99.99.99"
+  },
+  "args": {
+   "level": 3
+  },
+  "target": {},
+  "export_view": null,
+  "notes": []
+ },
+ "golden": {
+  "level": 3,
+  "rows": []
+ }
+}

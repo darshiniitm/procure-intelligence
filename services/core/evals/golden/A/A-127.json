@@ -1,0 +1,37 @@
+{
+ "id": "A-127",
+ "coordinates": {
+  "question": "summary",
+  "date_range": "outside",
+  "data_shape": "no_dates",
+  "business_unit": "none",
+  "category": "none",
+  "limit": "n/a",
+  "level": "n/a",
+  "threshold": "n/a",
+  "item_choice": "n/a",
+  "drill_by": "n/a",
+  "export_view": "n/a"
+ },
+ "request": {
+  "shape": "no_dates",
+  "question": "summary",
+  "filters": {
+   "date_from": "2000-01-01",
+   "date_to": "2000-01-31"
+  },
+  "args": {},
+  "target": {},
+  "export_view": null,
+  "notes": []
+ },
+ "golden": {
+  "total": 0.0,
+  "lines": 0,
+  "suppliers": 0,
+  "categories": 0,
+  "unclassified": 0.0,
+  "first_date": null,
+  "last_date": null
+ }
+}

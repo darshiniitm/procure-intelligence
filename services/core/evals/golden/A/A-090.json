@@ -1,0 +1,61 @@
+{
+ "id": "A-090",
+ "coordinates": {
+  "question": "drill",
+  "data_shape": "two_years",
+  "date_range": "inside",
+  "business_unit": "odd_chars",
+  "category": "none",
+  "limit": "n/a",
+  "level": "n/a",
+  "threshold": "n/a",
+  "item_choice": "n/a",
+  "drill_by": "file",
+  "export_view": "n/a"
+ },
+ "request": {
+  "shape": "two_years",
+  "question": "drill",
+  "filters": {
+   "date_from": "2024-07-01",
+   "date_to": "2025-07-13",
+   "business_unit": "Lab \"North\"; 5% é"
+  },
+  "args": {},
+  "target": {
+   "file": "a.csv"
+  },
+  "export_view": null,
+  "notes": []
+ },
+ "golden": {
+  "total_lines": 17,
+  "total_amount": 59745.16,
+  "lines": [
+   "a.csv|row 89",
+   "a.csv|row 39",
+   "a.csv|row 44",
+   "a.csv|row 17",
+   "a.csv|row 10",
+   "a.csv|row 19",
+   "a.csv|row 18",
+   "a.csv|row 95",
+   "a.csv|row 13",
+   "a.csv|row 79",
+   "a.csv|row 59",
+   "a.csv|row 88",
+   "a.csv|row 32",
+   "a.csv|row 80",
+   "a.csv|row 67",
+   "a.csv|row 7",
+   "a.csv|row 90"
+  ],
+  "first_source": {
+   "filename": "a.csv",
+   "row_ref": "row 89",
+   "supplier": "Acme Fasteners",
+   "item": "hydraulic oil 20l",
+   "amount_base": 6132.63
+  }
+ }
+}

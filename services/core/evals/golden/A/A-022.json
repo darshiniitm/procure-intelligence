@@ -1,0 +1,53 @@
+{
+ "id": "A-022",
+ "coordinates": {
+  "question": "top",
+  "data_shape": "zero_qty",
+  "date_range": "single_day",
+  "business_unit": "odd_chars",
+  "category": "l3",
+  "limit": "one",
+  "level": "n/a",
+  "threshold": "n/a",
+  "item_choice": "n/a",
+  "drill_by": "n/a",
+  "export_view": "n/a"
+ },
+ "request": {
+  "shape": "zero_qty",
+  "question": "top",
+  "filters": {
+   "date_from": "2025-07-11",
+   "date_to": "2025-07-11",
+   "business_unit": "Lab \"North\"; 5% é",
+   "category": "50.20.10"
+  },
+  "args": {
+   "limit": 1
+  },
+  "target": {},
+  "export_view": null,
+  "notes": []
+ },
+ "golden": {
+  "limit": 1,
+  "rows": [
+   {
+    "supplier_name": "Evergreen Oils",
+    "amount": 31200.0,
+    "lines": 1,
+    "categories": 1,
+    "share": 1.0
+   }
+  ],
+  "full": [
+   {
+    "supplier_name": "Evergreen Oils",
+    "amount": 31200.0,
+    "lines": 1,
+    "categories": 1,
+    "share": 1.0
+   }
+  ]
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "id": "A-002",
+ "coordinates": {
+  "question": "tree",
+  "data_shape": "many",
+  "date_range": "inside",
+  "business_unit": "with_data",
+  "category": "l1",
+  "limit": "n/a",
+  "level": "n/a",
+  "threshold": "n/a",
+  "item_choice": "n/a",
+  "drill_by": "n/a",
+  "export_view": "n/a"
+ },
+ "request": {
+  "shape": "many",
+  "question": "tree",
+  "filters": {
+   "date_from": "2025-03-21",
+   "date_to": "2025-10-19",
+   "business_unit": "Plant 1",
+   "category": "50"
+  },
+  "args": {},
+  "target": {},
+  "export_view": null,
+  "notes": []
+ },
+ "golden": {
+  "rows": [
+   {
+    "code": "50",
+    "name": "Logistics & Transportation",
+    "level": 1,
+    "parent_code": null,
+    "amount": 18770.4,
+    "lines": 3,
+    "suppliers": 3,
+    "share": 1.0
+   },
+   {
+    "code": "50.20",
+    "name": "Warehousing & Courier",
+    "level": 2,
+    "parent_code": "50",
+    "amount": 18770.4,
+    "lines": 3,
+    "suppliers": 3,
+    "share": 1.0
+   },
+   {
+    "code": "50.20.10",
+    "name": "Warehousing",
+    "level": 3,
+    "parent_code": "50.20",
+    "amount": 18770.4,
+    "lines": 3,
+    "suppliers": 3,
+    "share": 1.0
+   }
+  ]
+ }
+}

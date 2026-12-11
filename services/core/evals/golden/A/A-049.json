@@ -1,0 +1,55 @@
+{
+ "id": "A-049",
+ "coordinates": {
+  "question": "trend",
+  "data_shape": "no_dates",
+  "date_range": "none",
+  "business_unit": "with_data",
+  "category": "none",
+  "limit": "n/a",
+  "level": "n/a",
+  "threshold": "n/a",
+  "item_choice": "many_months",
+  "drill_by": "n/a",
+  "export_view": "n/a"
+ },
+ "request": {
+  "shape": "no_dates",
+  "question": "trend",
+  "filters": {
+   "business_unit": "HQ"
+  },
+  "args": {
+   "item_key": "pallet wrap 500mm"
+  },
+  "target": {},
+  "export_view": null,
+  "notes": []
+ },
+ "golden": {
+  "item_key": "pallet wrap 500mm",
+  "rows": [
+   {
+    "month": "2025-07",
+    "supplier_name": "Acme Fasteners",
+    "unit_price": 12.88,
+    "quantity": 49.0,
+    "lines": 1
+   },
+   {
+    "month": "2025-07",
+    "supplier_name": "Evergreen Oils",
+    "unit_price": 13.0,
+    "quantity": 133.0,
+    "lines": 1
+   },
+   {
+    "month": "2025-11",
+    "supplier_name": "Evergreen Oils",
+    "unit_price": 13.0,
+    "quantity": 87.0,
+    "lines": 1
+   }
+  ]
+ }
+}

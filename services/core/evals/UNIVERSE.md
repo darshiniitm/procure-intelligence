@@ -4,7 +4,7 @@
 
 Golden standard: Computed by a plain-Python oracle from the planted rows
 
-104 cases; 104 core cells; all pairs covered.
+152 cases; 104 core cells; all pairs covered.
 
 **question** (crossed in full)
 

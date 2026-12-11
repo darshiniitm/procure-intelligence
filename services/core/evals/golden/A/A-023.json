@@ -1,0 +1,53 @@
+{
+ "id": "A-023",
+ "coordinates": {
+  "question": "top",
+  "data_shape": "no_dates",
+  "date_range": "single_day",
+  "business_unit": "odd_chars",
+  "category": "l1",
+  "limit": "default",
+  "level": "n/a",
+  "threshold": "n/a",
+  "item_choice": "n/a",
+  "drill_by": "n/a",
+  "export_view": "n/a"
+ },
+ "request": {
+  "shape": "no_dates",
+  "question": "top",
+  "filters": {
+   "date_from": "2025-02-01",
+   "date_to": "2025-02-01",
+   "business_unit": "Lab \"North\"; 5% é",
+   "category": "30"
+  },
+  "args": {
+   "limit": null
+  },
+  "target": {},
+  "export_view": null,
+  "notes": []
+ },
+ "golden": {
+  "limit": 20,
+  "rows": [
+   {
+    "supplier_name": "Acme Fasteners",
+    "amount": 133.08,
+    "lines": 1,
+    "categories": 1,
+    "share": 1.0
+   }
+  ],
+  "full": [
+   {
+    "supplier_name": "Acme Fasteners",
+    "amount": 133.08,
+    "lines": 1,
+    "categories": 1,
+    "share": 1.0
+   }
+  ]
+ }
+}

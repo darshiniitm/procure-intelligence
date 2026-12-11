@@ -1,0 +1,45 @@
+{
+ "id": "A-096",
+ "coordinates": {
+  "question": "export",
+  "data_shape": "long_tail",
+  "date_range": "inside",
+  "business_unit": "odd_chars",
+  "category": "unclassified",
+  "limit": "n/a",
+  "level": "n/a",
+  "threshold": "n/a",
+  "item_choice": "n/a",
+  "drill_by": "n/a",
+  "export_view": "lines"
+ },
+ "request": {
+  "shape": "long_tail",
+  "question": "export",
+  "filters": {
+   "date_from": "2025-03-05",
+   "date_to": "2025-09-13",
+   "business_unit": "Lab \"North\"; 5% é",
+   "category": "UNCLASSIFIED"
+  },
+  "args": {},
+  "target": {},
+  "export_view": "lines",
+  "notes": []
+ },
+ "golden": {
+  "view": "lines",
+  "columns": [
+   "spend_date",
+   "supplier_name",
+   "category",
+   "item_description",
+   "amount_base",
+   "business_unit",
+   "filename",
+   "row_ref"
+  ],
+  "rows": [],
+  "expect_header_when_empty": true
+ }
+}

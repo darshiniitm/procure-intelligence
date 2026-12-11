@@ -1,0 +1,70 @@
+{
+ "id": "A-028",
+ "coordinates": {
+  "question": "count",
+  "data_shape": "many",
+  "date_range": "from_only",
+  "business_unit": "unassigned",
+  "category": "none",
+  "limit": "n/a",
+  "level": "l1",
+  "threshold": "n/a",
+  "item_choice": "n/a",
+  "drill_by": "n/a",
+  "export_view": "n/a"
+ },
+ "request": {
+  "shape": "many",
+  "question": "count",
+  "filters": {
+   "date_from": "2025-07-13",
+   "business_unit": "(none)"
+  },
+  "args": {
+   "level": 1
+  },
+  "target": {},
+  "export_view": null,
+  "notes": []
+ },
+ "golden": {
+  "level": 1,
+  "rows": [
+   {
+    "code": "10",
+    "name": "Raw Materials",
+    "suppliers": 2,
+    "amount": 1541.5,
+    "top_supplier_share": 0.704833
+   },
+   {
+    "code": "50",
+    "name": "Logistics & Transportation",
+    "suppliers": 1,
+    "amount": 29452.8,
+    "top_supplier_share": 1.0
+   },
+   {
+    "code": "40",
+    "name": "Maintenance, Repair & Operations",
+    "suppliers": 1,
+    "amount": 8553.39,
+    "top_supplier_share": 1.0
+   },
+   {
+    "code": "20",
+    "name": "Components & Parts",
+    "suppliers": 1,
+    "amount": 111.87,
+    "top_supplier_share": 1.0
+   },
+   {
+    "code": "60",
+    "name": "Energy & Utilities",
+    "suppliers": 1,
+    "amount": 16.88,
+    "top_supplier_share": 1.0
+   }
+  ]
+ }
+}

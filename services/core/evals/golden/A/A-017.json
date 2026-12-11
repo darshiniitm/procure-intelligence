@@ -1,0 +1,94 @@
+{
+ "id": "A-017",
+ "coordinates": {
+  "question": "top",
+  "data_shape": "dominant",
+  "date_range": "boundaries",
+  "business_unit": "with_data",
+  "category": "none",
+  "limit": "default",
+  "level": "n/a",
+  "threshold": "n/a",
+  "item_choice": "n/a",
+  "drill_by": "n/a",
+  "export_view": "n/a"
+ },
+ "request": {
+  "shape": "dominant",
+  "question": "top",
+  "filters": {
+   "date_from": "2025-01-01",
+   "date_to": "2025-12-20",
+   "business_unit": "Lab \"North\"; 5% é"
+  },
+  "args": {
+   "limit": null
+  },
+  "target": {},
+  "export_view": null,
+  "notes": []
+ },
+ "golden": {
+  "limit": 20,
+  "rows": [
+   {
+    "supplier_name": "Giant Corp",
+    "amount": 39347.95,
+    "lines": 12,
+    "categories": 6,
+    "share": 0.979437
+   },
+   {
+    "supplier_name": "Borealis Packaging",
+    "amount": 511.9,
+    "lines": 2,
+    "categories": 2,
+    "share": 0.012742
+   },
+   {
+    "supplier_name": "Granite Office",
+    "amount": 312.34,
+    "lines": 1,
+    "categories": 1,
+    "share": 0.007775
+   },
+   {
+    "supplier_name": "Evergreen Oils",
+    "amount": 1.84,
+    "lines": 1,
+    "categories": 1,
+    "share": 4.6e-05
+   }
+  ],
+  "full": [
+   {
+    "supplier_name": "Giant Corp",
+    "amount": 39347.95,
+    "lines": 12,
+    "categories": 6,
+    "share": 0.979437
+   },
+   {
+    "supplier_name": "Borealis Packaging",
+    "amount": 511.9,
+    "lines": 2,
+    "categories": 2,
+    "share": 0.012742
+   },
+   {
+    "supplier_name": "Granite Office",
+    "amount": 312.34,
+    "lines": 1,
+    "categories": 1,
+    "share": 0.007775
+   },
+   {
+    "supplier_name": "Evergreen Oils",
+    "amount": 1.84,
+    "lines": 1,
+    "categories": 1,
+    "share": 4.6e-05
+   }
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "id": "A-135",
+ "coordinates": {
+  "question": "top",
+  "business_unit": "unknown",
+  "data_shape": "long_tail",
+  "date_range": "none",
+  "category": "none",
+  "limit": "over",
+  "level": "n/a",
+  "threshold": "n/a",
+  "item_choice": "n/a",
+  "drill_by": "n/a",
+  "export_view": "n/a"
+ },
+ "request": {
+  "shape": "long_tail",
+  "question": "top",
+  "filters": {
+   "business_unit": "Nonexistent Unit"
+  },
+  "args": {
+   "limit": 50
+  },
+  "target": {},
+  "export_view": null,
+  "notes": []
+ },
+ "golden": {
+  "limit": 50,
+  "rows": [],
+  "full": []
+ }
+}

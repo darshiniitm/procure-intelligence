@@ -1,0 +1,65 @@
+{
+ "id": "A-025",
+ "coordinates": {
+  "question": "top",
+  "data_shape": "two_years",
+  "date_range": "none",
+  "business_unit": "with_data",
+  "category": "l3",
+  "limit": "one",
+  "level": "n/a",
+  "threshold": "n/a",
+  "item_choice": "n/a",
+  "drill_by": "n/a",
+  "export_view": "n/a"
+ },
+ "request": {
+  "shape": "two_years",
+  "question": "top",
+  "filters": {
+   "business_unit": "Plant 1",
+   "category": "50.20.10"
+  },
+  "args": {
+   "limit": 1
+  },
+  "target": {},
+  "export_view": null,
+  "notes": []
+ },
+ "golden": {
+  "limit": 1,
+  "rows": [
+   {
+    "supplier_name": "Delta Tools",
+    "amount": 124523.6,
+    "lines": 3,
+    "categories": 1,
+    "share": 0.63424
+   }
+  ],
+  "full": [
+   {
+    "supplier_name": "Delta Tools",
+    "amount": 124523.6,
+    "lines": 3,
+    "categories": 1,
+    "share": 0.63424
+   },
+   {
+    "supplier_name": "Evergreen Oils",
+    "amount": 56489.84,
+    "lines": 1,
+    "categories": 1,
+    "share": 0.287722
+   },
+   {
+    "supplier_name": "Borealis Packaging",
+    "amount": 15321.6,
+    "lines": 1,
+    "categories": 1,
+    "share": 0.078038
+   }
+  ]
+ }
+}

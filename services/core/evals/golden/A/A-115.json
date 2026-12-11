@@ -1,0 +1,34 @@
+{
+ "id": "A-115",
+ "coordinates": {
+  "question": "drill",
+  "date_range": "outside",
+  "data_shape": "one_month",
+  "business_unit": "none",
+  "category": "none",
+  "limit": "n/a",
+  "level": "n/a",
+  "threshold": "n/a",
+  "item_choice": "n/a",
+  "drill_by": "all",
+  "export_view": "n/a"
+ },
+ "request": {
+  "shape": "one_month",
+  "question": "drill",
+  "filters": {
+   "date_from": "2000-01-01",
+   "date_to": "2000-01-31"
+  },
+  "args": {},
+  "target": {},
+  "export_view": null,
+  "notes": []
+ },
+ "golden": {
+  "total_lines": 0,
+  "total_amount": 0.0,
+  "lines": [],
+  "first_source": null
+ }
+}

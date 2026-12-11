@@ -1,0 +1,64 @@
+{
+ "id": "A-010",
+ "coordinates": {
+  "question": "tree",
+  "data_shape": "no_dates",
+  "date_range": "inside",
+  "business_unit": "unassigned",
+  "category": "l3",
+  "limit": "n/a",
+  "level": "n/a",
+  "threshold": "n/a",
+  "item_choice": "n/a",
+  "drill_by": "n/a",
+  "export_view": "n/a"
+ },
+ "request": {
+  "shape": "no_dates",
+  "question": "tree",
+  "filters": {
+   "date_from": "2025-06-12",
+   "date_to": "2025-10-06",
+   "business_unit": "(none)",
+   "category": "10.10.10"
+  },
+  "args": {},
+  "target": {},
+  "export_view": null,
+  "notes": []
+ },
+ "golden": {
+  "rows": [
+   {
+    "code": "10",
+    "name": "Raw Materials",
+    "level": 1,
+    "parent_code": null,
+    "amount": 79.52,
+    "lines": 1,
+    "suppliers": 1,
+    "share": 1.0
+   },
+   {
+    "code": "10.10",
+    "name": "Metals",
+    "level": 2,
+    "parent_code": "10",
+    "amount": 79.52,
+    "lines": 1,
+    "suppliers": 1,
+    "share": 1.0
+   },
+   {
+    "code": "10.10.10",
+    "name": "Steel & Iron",
+    "level": 3,
+    "parent_code": "10.10",
+    "amount": 79.52,
+    "lines": 1,
+    "suppliers": 1,
+    "share": 1.0
+   }
+  ]
+ }
+}

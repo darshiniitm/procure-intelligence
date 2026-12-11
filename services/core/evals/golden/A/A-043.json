@@ -1,0 +1,35 @@
+{
+ "id": "A-043",
+ "coordinates": {
+  "question": "trend",
+  "data_shape": "dominant",
+  "date_range": "to_only",
+  "business_unit": "unassigned",
+  "category": "unclassified",
+  "limit": "n/a",
+  "level": "n/a",
+  "threshold": "n/a",
+  "item_choice": "one_month",
+  "drill_by": "n/a",
+  "export_view": "n/a"
+ },
+ "request": {
+  "shape": "dominant",
+  "question": "trend",
+  "filters": {
+   "date_to": "2025-08-06",
+   "business_unit": "(none)",
+   "category": "UNCLASSIFIED"
+  },
+  "args": {
+   "item_key": "cable tie 300mm"
+  },
+  "target": {},
+  "export_view": null,
+  "notes": []
+ },
+ "golden": {
+  "item_key": "cable tie 300mm",
+  "rows": []
+ }
+}

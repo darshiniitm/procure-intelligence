@@ -1,0 +1,81 @@
+{
+ "id": "A-085",
+ "coordinates": {
+  "question": "drill",
+  "data_shape": "multi_currency",
+  "date_range": "to_only",
+  "business_unit": "none",
+  "category": "none",
+  "limit": "n/a",
+  "level": "n/a",
+  "threshold": "n/a",
+  "item_choice": "n/a",
+  "drill_by": "all",
+  "export_view": "n/a"
+ },
+ "request": {
+  "shape": "multi_currency",
+  "question": "drill",
+  "filters": {
+   "date_to": "2025-07-05"
+  },
+  "args": {},
+  "target": {},
+  "export_view": null,
+  "notes": []
+ },
+ "golden": {
+  "total_lines": 41,
+  "total_amount": 100435.63,
+  "lines": [
+   "b.csv|row 34",
+   "b.csv|row 8",
+   "a.csv|row 18",
+   "b.csv|row 24",
+   "a.csv|row 23",
+   "a.csv|row 3",
+   "a.csv|row 32",
+   "b.csv|row 21",
+   "a.csv|row 33",
+   "a.csv|row 26",
+   "a.csv|row 39",
+   "b.csv|row 6",
+   "a.csv|row 30",
+   "b.csv|row 23",
+   "a.csv|row 19",
+   "a.csv|row 25",
+   "a.csv|row 13",
+   "b.csv|row 27",
+   "b.csv|row 18",
+   "b.csv|row 38",
+   "b.csv|row 3",
+   "a.csv|row 35",
+   "a.csv|row 17",
+   "a.csv|row 31",
+   "b.csv|row 29",
+   "a.csv|row 29",
+   "b.csv|row 13",
+   "a.csv|row 8",
+   "a.csv|row 5",
+   "b.csv|row 14",
+   "a.csv|row 37",
+   "b.csv|row 5",
+   "b.csv|row 2",
+   "b.csv|row 20",
+   "b.csv|row 4",
+   "b.csv|row 7",
+   "a.csv|row 6",
+   "a.csv|row 20",
+   "b.csv|row 40",
+   "a.csv|row 36",
+   "b.csv|row 10"
+  ],
+  "first_source": {
+   "filename": "b.csv",
+   "row_ref": "row 34",
+   "supplier": "Falcon Logistics",
+   "item": "hydraulic oil 20l",
+   "amount_base": 8363.6
+  }
+ }
+}

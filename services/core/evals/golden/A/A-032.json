@@ -1,0 +1,36 @@
+{
+ "id": "A-032",
+ "coordinates": {
+  "question": "count",
+  "data_shape": "unclassified",
+  "date_range": "inside",
+  "business_unit": "unassigned",
+  "category": "l2",
+  "limit": "n/a",
+  "level": "l2",
+  "threshold": "n/a",
+  "item_choice": "n/a",
+  "drill_by": "n/a",
+  "export_view": "n/a"
+ },
+ "request": {
+  "shape": "unclassified",
+  "question": "count",
+  "filters": {
+   "date_from": "2025-04-22",
+   "date_to": "2025-10-22",
+   "business_unit": "(none)",
+   "category": "10.10"
+  },
+  "args": {
+   "level": 2
+  },
+  "target": {},
+  "export_view": null,
+  "notes": []
+ },
+ "golden": {
+  "level": 2,
+  "rows": []
+ }
+}

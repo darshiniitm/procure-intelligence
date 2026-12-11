@@ -1,0 +1,35 @@
+{
+ "id": "A-113",
+ "coordinates": {
+  "question": "drill",
+  "category": "no_spend",
+  "data_shape": "zero_qty",
+  "date_range": "none",
+  "business_unit": "none",
+  "limit": "n/a",
+  "level": "n/a",
+  "threshold": "n/a",
+  "item_choice": "n/a",
+  "drill_by": "item",
+  "export_view": "n/a"
+ },
+ "request": {
+  "shape": "zero_qty",
+  "question": "drill",
+  "filters": {
+   "category": "70.20.10"
+  },
+  "args": {},
+  "target": {
+   "item": "printer paper a4"
+  },
+  "export_view": null,
+  "notes": []
+ },
+ "golden": {
+  "total_lines": 0,
+  "total_amount": 0.0,
+  "lines": [],
+  "first_source": null
+ }
+}

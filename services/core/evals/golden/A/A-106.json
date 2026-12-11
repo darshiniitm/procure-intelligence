@@ -1,0 +1,33 @@
+{
+ "id": "A-106",
+ "coordinates": {
+  "question": "count",
+  "business_unit": "without_data",
+  "data_shape": "many",
+  "date_range": "none",
+  "category": "none",
+  "limit": "n/a",
+  "level": "l1",
+  "threshold": "n/a",
+  "item_choice": "n/a",
+  "drill_by": "n/a",
+  "export_view": "n/a"
+ },
+ "request": {
+  "shape": "many",
+  "question": "count",
+  "filters": {
+   "business_unit": "Plant 3"
+  },
+  "args": {
+   "level": 1
+  },
+  "target": {},
+  "export_view": null,
+  "notes": []
+ },
+ "golden": {
+  "level": 1,
+  "rows": []
+ }
+}

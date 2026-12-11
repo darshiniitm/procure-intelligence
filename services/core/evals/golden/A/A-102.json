@@ -1,0 +1,56 @@
+{
+ "id": "A-102",
+ "coordinates": {
+  "question": "export",
+  "data_shape": "one_month",
+  "date_range": "single_day",
+  "business_unit": "odd_chars",
+  "category": "l3",
+  "limit": "n/a",
+  "level": "n/a",
+  "threshold": "n/a",
+  "item_choice": "n/a",
+  "drill_by": "n/a",
+  "export_view": "lines"
+ },
+ "request": {
+  "shape": "one_month",
+  "question": "export",
+  "filters": {
+   "date_from": "2025-05-06",
+   "date_to": "2025-05-06",
+   "business_unit": "Lab \"North\"; 5% é",
+   "category": "20.20.10"
+  },
+  "args": {},
+  "target": {},
+  "export_view": "lines",
+  "notes": []
+ },
+ "golden": {
+  "view": "lines",
+  "columns": [
+   "spend_date",
+   "supplier_name",
+   "category",
+   "item_description",
+   "amount_base",
+   "business_unit",
+   "filename",
+   "row_ref"
+  ],
+  "rows": [
+   {
+    "spend_date": "2025-05-06",
+    "supplier_name": "Evergreen Oils",
+    "category": "Cables & Wiring",
+    "item_description": "safety gloves l",
+    "amount_base": 66.6,
+    "business_unit": "Lab \"North\"; 5% é",
+    "filename": "a.csv",
+    "row_ref": "row 25"
+   }
+  ],
+  "expect_header_when_empty": true
+ }
+}

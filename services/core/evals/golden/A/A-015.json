@@ -1,0 +1,79 @@
+{
+ "id": "A-015",
+ "coordinates": {
+  "question": "top",
+  "data_shape": "many",
+  "date_range": "none",
+  "business_unit": "odd_chars",
+  "category": "l2",
+  "limit": "over",
+  "level": "n/a",
+  "threshold": "n/a",
+  "item_choice": "n/a",
+  "drill_by": "n/a",
+  "export_view": "n/a"
+ },
+ "request": {
+  "shape": "many",
+  "question": "top",
+  "filters": {
+   "business_unit": "Lab \"North\"; 5% é",
+   "category": "50.20"
+  },
+  "args": {
+   "limit": 50
+  },
+  "target": {},
+  "export_view": null,
+  "notes": []
+ },
+ "golden": {
+  "limit": 50,
+  "rows": [
+   {
+    "supplier_name": "Delta Tools",
+    "amount": 55372.8,
+    "lines": 2,
+    "categories": 1,
+    "share": 0.543997
+   },
+   {
+    "supplier_name": "Café Müller GmbH",
+    "amount": 36720.0,
+    "lines": 1,
+    "categories": 1,
+    "share": 0.360747
+   },
+   {
+    "supplier_name": "Kestrel Cables",
+    "amount": 9696.0,
+    "lines": 1,
+    "categories": 1,
+    "share": 0.095256
+   }
+  ],
+  "full": [
+   {
+    "supplier_name": "Delta Tools",
+    "amount": 55372.8,
+    "lines": 2,
+    "categories": 1,
+    "share": 0.543997
+   },
+   {
+    "supplier_name": "Café Müller GmbH",
+    "amount": 36720.0,
+    "lines": 1,
+    "categories": 1,
+    "share": 0.360747
+   },
+   {
+    "supplier_name": "Kestrel Cables",
+    "amount": 9696.0,
+    "lines": 1,
+    "categories": 1,
+    "share": 0.095256
+   }
+  ]
+ }
+}

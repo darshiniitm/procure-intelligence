@@ -1,0 +1,38 @@
+{
+ "id": "A-134",
+ "coordinates": {
+  "question": "tail",
+  "date_range": "reversed",
+  "data_shape": "dominant",
+  "business_unit": "none",
+  "category": "none",
+  "limit": "n/a",
+  "level": "n/a",
+  "threshold": "default",
+  "item_choice": "n/a",
+  "drill_by": "n/a",
+  "export_view": "n/a"
+ },
+ "request": {
+  "shape": "dominant",
+  "question": "tail",
+  "filters": {
+   "date_from": "2025-12-20",
+   "date_to": "2025-01-01"
+  },
+  "args": {
+   "threshold": 0.8
+  },
+  "target": {},
+  "export_view": null,
+  "notes": []
+ },
+ "golden": {
+  "threshold": 0.8,
+  "suppliers": 0,
+  "tail_suppliers": 0,
+  "tail_amount": 0,
+  "tail_share": 0,
+  "rows": []
+ }
+}

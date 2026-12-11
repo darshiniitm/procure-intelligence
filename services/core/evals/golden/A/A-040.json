@@ -1,0 +1,36 @@
+{
+ "id": "A-040",
+ "coordinates": {
+  "question": "trend",
+  "data_shape": "one_supplier",
+  "date_range": "inside",
+  "business_unit": "with_data",
+  "category": "l1",
+  "limit": "n/a",
+  "level": "n/a",
+  "threshold": "n/a",
+  "item_choice": "unknown",
+  "drill_by": "n/a",
+  "export_view": "n/a"
+ },
+ "request": {
+  "shape": "one_supplier",
+  "question": "trend",
+  "filters": {
+   "date_from": "2025-02-16",
+   "date_to": "2025-09-12",
+   "business_unit": "Plant 2",
+   "category": "50"
+  },
+  "args": {
+   "item_key": "no such item"
+  },
+  "target": {},
+  "export_view": null,
+  "notes": []
+ },
+ "golden": {
+  "item_key": "no such item",
+  "rows": []
+ }
+}

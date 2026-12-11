@@ -1,0 +1,33 @@
+{
+ "id": "A-107",
+ "coordinates": {
+  "question": "count",
+  "category": "no_spend",
+  "data_shape": "ties",
+  "date_range": "none",
+  "business_unit": "none",
+  "limit": "n/a",
+  "level": "l2",
+  "threshold": "n/a",
+  "item_choice": "n/a",
+  "drill_by": "n/a",
+  "export_view": "n/a"
+ },
+ "request": {
+  "shape": "ties",
+  "question": "count",
+  "filters": {
+   "category": "30.10.10"
+  },
+  "args": {
+   "level": 2
+  },
+  "target": {},
+  "export_view": null,
+  "notes": []
+ },
+ "golden": {
+  "level": 2,
+  "rows": []
+ }
+}

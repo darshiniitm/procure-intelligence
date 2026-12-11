@@ -1,0 +1,35 @@
+{
+ "id": "A-050",
+ "coordinates": {
+  "question": "trend",
+  "data_shape": "one_month",
+  "date_range": "inside",
+  "business_unit": "unassigned",
+  "category": "none",
+  "limit": "n/a",
+  "level": "n/a",
+  "threshold": "n/a",
+  "item_choice": "unknown",
+  "drill_by": "n/a",
+  "export_view": "n/a"
+ },
+ "request": {
+  "shape": "one_month",
+  "question": "trend",
+  "filters": {
+   "date_from": "2025-05-08",
+   "date_to": "2025-05-21",
+   "business_unit": "(none)"
+  },
+  "args": {
+   "item_key": "no such item"
+  },
+  "target": {},
+  "export_view": null,
+  "notes": []
+ },
+ "golden": {
+  "item_key": "no such item",
+  "rows": []
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "id": "A-120",
+ "coordinates": {
+  "question": "export",
+  "category": "unknown",
+  "data_shape": "ties",
+  "date_range": "none",
+  "business_unit": "none",
+  "limit": "n/a",
+  "level": "n/a",
+  "threshold": "n/a",
+  "item_choice": "n/a",
+  "drill_by": "n/a",
+  "export_view": "lines"
+ },
+ "request": {
+  "shape": "ties",
+  "question": "export",
+  "filters": {
+   "category": "99.99.99"
+  },
+  "args": {},
+  "target": {},
+  "export_view": "lines",
+  "notes": []
+ },
+ "golden": {
+  "view": "lines",
+  "columns": [
+   "spend_date",
+   "supplier_name",
+   "category",
+   "item_description",
+   "amount_base",
+   "business_unit",
+   "filename",
+   "row_ref"
+  ],
+  "rows": [],
+  "expect_header_when_empty": true
+ }
+}

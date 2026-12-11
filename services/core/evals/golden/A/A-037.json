@@ -1,0 +1,35 @@
+{
+ "id": "A-037",
+ "coordinates": {
+  "question": "count",
+  "data_shape": "one_month",
+  "date_range": "to_only",
+  "business_unit": "with_data",
+  "category": "unclassified",
+  "limit": "n/a",
+  "level": "l1",
+  "threshold": "n/a",
+  "item_choice": "n/a",
+  "drill_by": "n/a",
+  "export_view": "n/a"
+ },
+ "request": {
+  "shape": "one_month",
+  "question": "count",
+  "filters": {
+   "date_to": "2025-05-14",
+   "business_unit": "Plant 1",
+   "category": "UNCLASSIFIED"
+  },
+  "args": {
+   "level": 1
+  },
+  "target": {},
+  "export_view": null,
+  "notes": []
+ },
+ "golden": {
+  "level": 1,
+  "rows": []
+ }
+}

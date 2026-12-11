@@ -4,6 +4,9 @@
 #   applies_to    -> the dimension only exists for those values of the family's `selector`
 #   pair_with     -> pairwise coverage is only required against these dimensions (default: all);
 #                    [] means: just make sure every value is used, spread across the core rows
+#   solo = true   -> (on a value) a degenerate value such as an unknown name or an empty range.
+#                    It is tested with every selector value but alone, with the other filters
+#                    left at their `neutral` value, so a failure points at it and nothing else.
 # Every dimension ends with an explicit "other / invalid" style value, so the grid has no hole.
 
 # ---------------------------------------------------------------- A. Analytics questions
@@ -45,38 +48,41 @@ values = [
 
 [A.date_range]
 core = false
+neutral = "none"
 values = [
   { id = "none", text = "No date filter" },
   { id = "inside", text = "A range strictly inside the data" },
   { id = "boundaries", text = "From the exact first day to the exact last day" },
   { id = "from_only", text = "Open-ended: from a date, no end" },
   { id = "to_only", text = "Open-ended: up to a date, no start" },
-  { id = "reversed", text = "From is after to" },
-  { id = "outside", text = "A range with no data in it" },
+  { id = "reversed", text = "From is after to", solo = true },
+  { id = "outside", text = "A range with no data in it", solo = true },
   { id = "single_day", text = "One day only" },
 ]
 
 [A.business_unit]
 core = false
+neutral = "none"
 values = [
   { id = "none", text = "No business unit filter" },
   { id = "with_data", text = "A unit that has spend" },
-  { id = "without_data", text = "A real unit name with no spend in this range" },
+  { id = "without_data", text = "A real unit name with no spend in this range", solo = true },
   { id = "unassigned", text = "The '(none)' bucket for lines without a unit" },
-  { id = "unknown", text = "A name that does not exist" },
+  { id = "unknown", text = "A name that does not exist", solo = true },
   { id = "odd_chars", text = "Name with quotes, accents, % and ;" },
 ]
 
 [A.category]
 core = false
+neutral = "none"
 values = [
   { id = "none", text = "No category filter" },
   { id = "l1", text = "A level 1 code" },
   { id = "l2", text = "A level 2 code" },
   { id = "l3", text = "A level 3 code" },
   { id = "unclassified", text = "UNCLASSIFIED" },
-  { id = "no_spend", text = "A valid code with no spend" },
-  { id = "unknown", text = "A code that is not in the taxonomy" },
+  { id = "no_spend", text = "A valid code with no spend", solo = true },
+  { id = "unknown", text = "A code that is not in the taxonomy", solo = true },
 ]
 
 [A.limit]

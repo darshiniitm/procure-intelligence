@@ -1,0 +1,42 @@
+{
+ "id": "A-094",
+ "coordinates": {
+  "question": "export",
+  "data_shape": "ties",
+  "date_range": "single_day",
+  "business_unit": "odd_chars",
+  "category": "l2",
+  "limit": "n/a",
+  "level": "n/a",
+  "threshold": "n/a",
+  "item_choice": "n/a",
+  "drill_by": "n/a",
+  "export_view": "tail"
+ },
+ "request": {
+  "shape": "ties",
+  "question": "export",
+  "filters": {
+   "date_from": "2025-01-10",
+   "date_to": "2025-01-10",
+   "business_unit": "Lab \"North\"; 5% é",
+   "category": "10.10"
+  },
+  "args": {},
+  "target": {},
+  "export_view": "tail",
+  "notes": []
+ },
+ "golden": {
+  "view": "tail",
+  "columns": [
+   "supplier_name",
+   "amount",
+   "lines",
+   "cum_share",
+   "is_tail"
+  ],
+  "rows": [],
+  "expect_header_when_empty": true
+ }
+}

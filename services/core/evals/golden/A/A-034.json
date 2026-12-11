@@ -1,0 +1,64 @@
+{
+ "id": "A-034",
+ "coordinates": {
+  "question": "count",
+  "data_shape": "credit_notes",
+  "date_range": "inside",
+  "business_unit": "odd_chars",
+  "category": "none",
+  "limit": "n/a",
+  "level": "l1",
+  "threshold": "n/a",
+  "item_choice": "n/a",
+  "drill_by": "n/a",
+  "export_view": "n/a"
+ },
+ "request": {
+  "shape": "credit_notes",
+  "question": "count",
+  "filters": {
+   "date_from": "2025-04-14",
+   "date_to": "2025-10-04",
+   "business_unit": "Lab \"North\"; 5% é"
+  },
+  "args": {
+   "level": 1
+  },
+  "target": {},
+  "export_view": null,
+  "notes": []
+ },
+ "golden": {
+  "level": 1,
+  "rows": [
+   {
+    "code": "60",
+    "name": "Energy & Utilities",
+    "suppliers": 2,
+    "amount": 2063.62,
+    "top_supplier_share": 0.558291
+   },
+   {
+    "code": "10",
+    "name": "Raw Materials",
+    "suppliers": 2,
+    "amount": 704.17,
+    "top_supplier_share": 0.987716
+   },
+   {
+    "code": "UNCLASSIFIED",
+    "name": "(unclassified)",
+    "suppliers": 1,
+    "amount": 377.6,
+    "top_supplier_share": 1.0
+   },
+   {
+    "code": "30",
+    "name": "Packaging",
+    "suppliers": 1,
+    "amount": 93.94,
+    "top_supplier_share": 1.0
+   }
+  ]
+ }
+}

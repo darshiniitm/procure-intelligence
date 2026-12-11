@@ -1,0 +1,63 @@
+{
+ "id": "A-004",
+ "coordinates": {
+  "question": "tree",
+  "data_shape": "dominant",
+  "date_range": "from_only",
+  "business_unit": "odd_chars",
+  "category": "l3",
+  "limit": "n/a",
+  "level": "n/a",
+  "threshold": "n/a",
+  "item_choice": "n/a",
+  "drill_by": "n/a",
+  "export_view": "n/a"
+ },
+ "request": {
+  "shape": "dominant",
+  "question": "tree",
+  "filters": {
+   "date_from": "2025-08-06",
+   "business_unit": "Lab \"North\"; 5% é",
+   "category": "50.20.10"
+  },
+  "args": {},
+  "target": {},
+  "export_view": null,
+  "notes": []
+ },
+ "golden": {
+  "rows": [
+   {
+    "code": "50",
+    "name": "Logistics & Transportation",
+    "level": 1,
+    "parent_code": null,
+    "amount": 35006.4,
+    "lines": 1,
+    "suppliers": 1,
+    "share": 1.0
+   },
+   {
+    "code": "50.20",
+    "name": "Warehousing & Courier",
+    "level": 2,
+    "parent_code": "50",
+    "amount": 35006.4,
+    "lines": 1,
+    "suppliers": 1,
+    "share": 1.0
+   },
+   {
+    "code": "50.20.10",
+    "name": "Warehousing",
+    "level": 3,
+    "parent_code": "50.20",
+    "amount": 35006.4,
+    "lines": 1,
+    "suppliers": 1,
+    "share": 1.0
+   }
+  ]
+ }
+}

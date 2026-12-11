@@ -1,0 +1,46 @@
+{
+ "id": "A-086",
+ "coordinates": {
+  "question": "drill",
+  "data_shape": "credit_notes",
+  "date_range": "single_day",
+  "business_unit": "with_data",
+  "category": "l1",
+  "limit": "n/a",
+  "level": "n/a",
+  "threshold": "n/a",
+  "item_choice": "n/a",
+  "drill_by": "supplier",
+  "export_view": "n/a"
+ },
+ "request": {
+  "shape": "credit_notes",
+  "question": "drill",
+  "filters": {
+   "date_from": "2025-06-26",
+   "date_to": "2025-06-26",
+   "business_unit": "Plant 1",
+   "category": "50"
+  },
+  "args": {},
+  "target": {
+   "supplier": "Café Müller GmbH"
+  },
+  "export_view": null,
+  "notes": []
+ },
+ "golden": {
+  "total_lines": 1,
+  "total_amount": 7200.0,
+  "lines": [
+   "a.csv|row 21"
+  ],
+  "first_source": {
+   "filename": "a.csv",
+   "row_ref": "row 21",
+   "supplier": "Café Müller GmbH",
+   "item": "forklift service",
+   "amount_base": 7200.0
+  }
+ }
+}

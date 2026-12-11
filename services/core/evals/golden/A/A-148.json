@@ -1,0 +1,33 @@
+{
+ "id": "A-148",
+ "coordinates": {
+  "question": "trend",
+  "business_unit": "without_data",
+  "data_shape": "long_tail",
+  "date_range": "none",
+  "category": "none",
+  "limit": "n/a",
+  "level": "n/a",
+  "threshold": "n/a",
+  "item_choice": "one_month",
+  "drill_by": "n/a",
+  "export_view": "n/a"
+ },
+ "request": {
+  "shape": "long_tail",
+  "question": "trend",
+  "filters": {
+   "business_unit": "Plant 3"
+  },
+  "args": {
+   "item_key": "corrugated box 40x30"
+  },
+  "target": {},
+  "export_view": null,
+  "notes": []
+ },
+ "golden": {
+  "item_key": "corrugated box 40x30",
+  "rows": []
+ }
+}

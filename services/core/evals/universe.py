@@ -26,6 +26,8 @@ class Dim:
     text: dict[str, str]
     applies_to: tuple[str, ...] | None
     pair_with: tuple[str, ...] | None = None
+    solo: frozenset[str] = frozenset()
+    neutral: str | None = None
 
 
 @dataclass
@@ -59,6 +61,8 @@ def load(path: Path = UNIVERSE_PATH) -> dict[str, Family]:
                     {v["id"]: v["text"] for v in d["values"]},
                     tuple(d["applies_to"]) if "applies_to" in d else None,
                     tuple(d["pair_with"]) if "pair_with" in d else None,
+                    frozenset(v["id"] for v in d["values"] if v.get("solo")),
+                    d.get("neutral"),
                 )
             )
         if fam.selector and not any(d.name == fam.selector and d.core for d in fam.dims):
@@ -100,6 +104,18 @@ def _coverable(fam: Family, a: tuple[str, str], b: tuple[str, str]) -> bool:
     return sels is None or bool(sels)
 
 
+def _required(fam: Family, a: tuple[str, str], b: tuple[str, str]) -> bool:
+    """Is this value pair one the grid must cover? Solo values only pair with the selector."""
+    da, db = fam.dim(a[0]), fam.dim(b[0])
+    if not _wanted(da, db):
+        return False
+    a_solo, b_solo = a[1] in da.solo, b[1] in db.solo
+    if a_solo or b_solo:
+        other = db.name if a_solo else da.name
+        return other == fam.selector
+    return True
+
+
 def _wanted(d1: Dim, d2: Dim) -> bool:
     return (d1.pair_with is None or d2.name in d1.pair_with) and (
         d2.pair_with is None or d1.name in d2.pair_with
@@ -109,21 +125,17 @@ def _wanted(d1: Dim, d2: Dim) -> bool:
 def all_pairs(fam: Family) -> set[Pair]:
     out: set[Pair] = set()
     for d1, d2 in itertools.combinations(fam.dims, 2):
-        if not _wanted(d1, d2):
-            continue
         for v1, v2 in itertools.product(d1.values, d2.values):
-            if _coverable(fam, (d1.name, v1), (d2.name, v2)):
+            if _required(fam, (d1.name, v1), (d2.name, v2)) and _coverable(
+                fam, (d1.name, v1), (d2.name, v2)
+            ):
                 out.add(_pair(fam, (d1.name, v1), (d2.name, v2)))
     return out
 
 
 def case_pairs(fam: Family, case: Case) -> set[Pair]:
     facts = [(k, v) for k, v in case.items() if v != NA]
-    return {
-        _pair(fam, a, b)
-        for a, b in itertools.combinations(facts, 2)
-        if _wanted(fam.dim(a[0]), fam.dim(b[0]))
-    }
+    return {_pair(fam, a, b) for a, b in itertools.combinations(facts, 2) if _required(fam, a, b)}
 
 
 def _gain(fam: Family, case: Case, dim: str, value: str, uncovered: set[Pair]) -> int:
@@ -136,8 +148,9 @@ def _gain(fam: Family, case: Case, dim: str, value: str, uncovered: set[Pair]) -
 
 def _pick(fam: Family, d: Dim, case: Case, uncovered: set[Pair], salt: int) -> str:
     n = len(d.values)
+    ok = [i for i in range(n) if d.values[i] not in d.solo]
     best = max(
-        range(n),
+        ok,
         key=lambda i: (_gain(fam, case, d.name, d.values[i], uncovered), -((i - salt) % n)),
     )
     return d.values[best]
@@ -179,11 +192,14 @@ def generate(fam: Family) -> list[Case]:
             case[fam.selector] = max(
                 ok, key=lambda v: (_gain(fam, case, sel_name, v, uncovered), -salt % 7)
             )
+        has_solo = any(v in fam.dim(k).solo for k, v in case.items())
         for d in fam.dims:
             if d.name in case:
                 continue
             if not _applies(fam, d, case):
                 case[d.name] = NA
+            elif has_solo and d.neutral:
+                case[d.name] = d.neutral
             else:
                 case[d.name] = _pick(fam, d, case, uncovered, salt)
         uncovered -= case_pairs(fam, case)

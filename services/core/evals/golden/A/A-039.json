@@ -1,0 +1,36 @@
+{
+ "id": "A-039",
+ "coordinates": {
+  "question": "count",
+  "data_shape": "empty",
+  "date_range": "single_day",
+  "business_unit": "unassigned",
+  "category": "l3",
+  "limit": "n/a",
+  "level": "l3",
+  "threshold": "n/a",
+  "item_choice": "n/a",
+  "drill_by": "n/a",
+  "export_view": "n/a"
+ },
+ "request": {
+  "shape": "empty",
+  "question": "count",
+  "filters": {
+   "date_from": "2025-06-15",
+   "date_to": "2025-06-15",
+   "business_unit": "(none)",
+   "category": "10.10.10"
+  },
+  "args": {
+   "level": 3
+  },
+  "target": {},
+  "export_view": null,
+  "notes": []
+ },
+ "golden": {
+  "level": 3,
+  "rows": []
+ }
+}

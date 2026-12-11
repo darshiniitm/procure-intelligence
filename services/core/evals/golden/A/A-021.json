@@ -1,0 +1,65 @@
+{
+ "id": "A-021",
+ "coordinates": {
+  "question": "top",
+  "data_shape": "credit_notes",
+  "date_range": "to_only",
+  "business_unit": "unassigned",
+  "category": "none",
+  "limit": "over",
+  "level": "n/a",
+  "threshold": "n/a",
+  "item_choice": "n/a",
+  "drill_by": "n/a",
+  "export_view": "n/a"
+ },
+ "request": {
+  "shape": "credit_notes",
+  "question": "top",
+  "filters": {
+   "date_to": "2025-07-14",
+   "business_unit": "(none)"
+  },
+  "args": {
+   "limit": 50
+  },
+  "target": {},
+  "export_view": null,
+  "notes": []
+ },
+ "golden": {
+  "limit": 50,
+  "rows": [
+   {
+    "supplier_name": "Acme Fasteners",
+    "amount": 32640.35,
+    "lines": 2,
+    "categories": 2,
+    "share": 0.988877
+   },
+   {
+    "supplier_name": "Delta Tools",
+    "amount": 367.14,
+    "lines": 1,
+    "categories": 1,
+    "share": 0.011123
+   }
+  ],
+  "full": [
+   {
+    "supplier_name": "Acme Fasteners",
+    "amount": 32640.35,
+    "lines": 2,
+    "categories": 2,
+    "share": 0.988877
+   },
+   {
+    "supplier_name": "Delta Tools",
+    "amount": 367.14,
+    "lines": 1,
+    "categories": 1,
+    "share": 0.011123
+   }
+  ]
+ }
+}

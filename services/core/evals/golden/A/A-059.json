@@ -1,0 +1,48 @@
+{
+ "id": "A-059",
+ "coordinates": {
+  "question": "tail",
+  "data_shape": "multi_currency",
+  "date_range": "boundaries",
+  "business_unit": "odd_chars",
+  "category": "l2",
+  "limit": "n/a",
+  "level": "n/a",
+  "threshold": "default",
+  "item_choice": "n/a",
+  "drill_by": "n/a",
+  "export_view": "n/a"
+ },
+ "request": {
+  "shape": "multi_currency",
+  "question": "tail",
+  "filters": {
+   "date_from": "2025-01-01",
+   "date_to": "2025-12-26",
+   "business_unit": "Lab \"North\"; 5% é",
+   "category": "50.20"
+  },
+  "args": {
+   "threshold": 0.8
+  },
+  "target": {},
+  "export_view": null,
+  "notes": []
+ },
+ "golden": {
+  "threshold": 0.8,
+  "suppliers": 1,
+  "tail_suppliers": 0,
+  "tail_amount": 0,
+  "tail_share": 0.0,
+  "rows": [
+   {
+    "supplier_name": "Falcon Logistics",
+    "amount": 31641.6,
+    "lines": 1,
+    "cum_share": 1.0,
+    "is_tail": false
+   }
+  ]
+ }
+}

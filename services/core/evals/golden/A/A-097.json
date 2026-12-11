@@ -1,0 +1,54 @@
+{
+ "id": "A-097",
+ "coordinates": {
+  "question": "export",
+  "data_shape": "unclassified",
+  "date_range": "boundaries",
+  "business_unit": "none",
+  "category": "none",
+  "limit": "n/a",
+  "level": "n/a",
+  "threshold": "n/a",
+  "item_choice": "n/a",
+  "drill_by": "n/a",
+  "export_view": "tree"
+ },
+ "request": {
+  "shape": "unclassified",
+  "question": "export",
+  "filters": {
+   "date_from": "2025-01-05",
+   "date_to": "2025-12-26"
+  },
+  "args": {},
+  "target": {},
+  "export_view": "tree",
+  "notes": []
+ },
+ "golden": {
+  "view": "tree",
+  "columns": [
+   "code",
+   "name",
+   "level",
+   "parent_code",
+   "amount",
+   "lines",
+   "suppliers",
+   "share"
+  ],
+  "rows": [
+   {
+    "code": "UNCLASSIFIED",
+    "name": "(unclassified)",
+    "level": 1,
+    "parent_code": null,
+    "amount": 350605.66,
+    "lines": 60,
+    "suppliers": 6,
+    "share": 1.0
+   }
+  ],
+  "expect_header_when_empty": true
+ }
+}

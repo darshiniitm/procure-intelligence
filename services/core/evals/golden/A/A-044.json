@@ -1,0 +1,44 @@
+{
+ "id": "A-044",
+ "coordinates": {
+  "question": "trend",
+  "data_shape": "long_tail",
+  "date_range": "single_day",
+  "business_unit": "unassigned",
+  "category": "l2",
+  "limit": "n/a",
+  "level": "n/a",
+  "threshold": "n/a",
+  "item_choice": "many_months",
+  "drill_by": "n/a",
+  "export_view": "n/a"
+ },
+ "request": {
+  "shape": "long_tail",
+  "question": "trend",
+  "filters": {
+   "date_from": "2025-03-11",
+   "date_to": "2025-03-11",
+   "business_unit": "(none)",
+   "category": "30.10"
+  },
+  "args": {
+   "item_key": "corrugated box 40x30"
+  },
+  "target": {},
+  "export_view": null,
+  "notes": []
+ },
+ "golden": {
+  "item_key": "corrugated box 40x30",
+  "rows": [
+   {
+    "month": "2025-03",
+    "supplier_name": "Alpha Mega",
+    "unit_price": 1.0,
+    "quantity": 50.0,
+    "lines": 1
+   }
+  ]
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "id": "A-041",
+ "coordinates": {
+  "question": "trend",
+  "data_shape": "many",
+  "date_range": "boundaries",
+  "business_unit": "none",
+  "category": "l3",
+  "limit": "n/a",
+  "level": "n/a",
+  "threshold": "n/a",
+  "item_choice": "one_supplier",
+  "drill_by": "n/a",
+  "export_view": "n/a"
+ },
+ "request": {
+  "shape": "many",
+  "question": "trend",
+  "filters": {
+   "date_from": "2025-01-08",
+   "date_to": "2025-12-26",
+   "category": "50.20.10"
+  },
+  "args": {
+   "item_key": "forklift service"
+  },
+  "target": {},
+  "export_view": null,
+  "notes": []
+ },
+ "golden": {
+  "item_key": "forklift service",
+  "rows": [
+   {
+    "month": "2025-01",
+    "supplier_name": "=SUM(A1) Traders",
+    "unit_price": 247.2,
+    "quantity": 129.0,
+    "lines": 1
+   },
+   {
+    "month": "2025-02",
+    "supplier_name": "Kestrel Cables",
+    "unit_price": 242.4,
+    "quantity": 40.0,
+    "lines": 1
+   },
+   {
+    "month": "2025-03",
+    "supplier_name": "Café Müller GmbH",
+    "unit_price": 240.0,
+    "quantity": 56.0,
+    "lines": 1
+   },
+   {
+    "month": "2025-04",
+    "supplier_name": "Granite Office",
+    "unit_price": 249.6,
+    "quantity": 21.0,
+    "lines": 1
+   },
+   {
+    "month": "2025-05",
+    "supplier_name": "Evergreen Oils",
+    "unit_price": 249.6,
+    "quantity": 135.0,
+    "lines": 1
+   },
+   {
+    "month": "2025-08",
+    "supplier_name": "Borealis Packaging",
+    "unit_price": 240.0,
+    "quantity": 15.0,
+    "lines": 1
+   },
+   {
+    "month": "2025-09",
+    "supplier_name": "Delta Tools",
+    "unit_price": 247.2,
+    "quantity": 137.0,
+    "lines": 1
+   },
+   {
+    "month": "2025-09",
+    "supplier_name": "Juniper Safety",
+    "unit_price": 247.2,
+    "quantity": 7.0,
+    "lines": 1
+   },
+   {
+    "month": "2025-11",
+    "supplier_name": "Café Müller GmbH",
+    "unit_price": 240.0,
+    "quantity": 153.0,
+    "lines": 1
+   },
+   {
+    "month": "2025-12",
+    "supplier_name": "Delta Tools",
+    "unit_price": 247.2,
+    "quantity": 87.0,
+    "lines": 1
+   },
+   {
+    "month": "2025-12",
+    "supplier_name": "Granite Office",
+    "unit_price": 249.6,
+    "quantity": 118.0,
+    "lines": 1
+   }
+  ]
+ }
+}

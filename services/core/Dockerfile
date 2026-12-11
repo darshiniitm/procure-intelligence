@@ -13,4 +13,5 @@ COPY alembic.ini ./
 COPY core ./core
 COPY api ./api
 COPY worker ./worker
+COPY evals ./evals
 CMD ["uvicorn", "api.main:app", "--host", "0.0.0.0", "--port", "8000"]

@@ -1,0 +1,41 @@
+{
+ "id": "A-031",
+ "coordinates": {
+  "question": "count",
+  "data_shape": "long_tail",
+  "date_range": "none",
+  "business_unit": "none",
+  "category": "unclassified",
+  "limit": "n/a",
+  "level": "l1",
+  "threshold": "n/a",
+  "item_choice": "n/a",
+  "drill_by": "n/a",
+  "export_view": "n/a"
+ },
+ "request": {
+  "shape": "long_tail",
+  "question": "count",
+  "filters": {
+   "category": "UNCLASSIFIED"
+  },
+  "args": {
+   "level": 1
+  },
+  "target": {},
+  "export_view": null,
+  "notes": []
+ },
+ "golden": {
+  "level": 1,
+  "rows": [
+   {
+    "code": "UNCLASSIFIED",
+    "name": "(unclassified)",
+    "suppliers": 2,
+    "amount": 867.99,
+    "top_supplier_share": 0.993099
+   }
+  ]
+ }
+}
