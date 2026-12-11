@@ -1,0 +1,362 @@
+[
+ {
+  "id": "E-001",
+  "coordinates": {
+   "description_type": "clear",
+   "depth": "l1",
+   "prior_knowledge": "nothing",
+   "supplier_context": "matching"
+  }
+ },
+ {
+  "id": "E-002",
+  "coordinates": {
+   "description_type": "clear",
+   "depth": "l2",
+   "prior_knowledge": "rule",
+   "supplier_context": "absent"
+  }
+ },
+ {
+  "id": "E-003",
+  "coordinates": {
+   "description_type": "clear",
+   "depth": "l3",
+   "prior_knowledge": "cache",
+   "supplier_context": "misleading"
+  }
+ },
+ {
+  "id": "E-004",
+  "coordinates": {
+   "description_type": "generic",
+   "depth": "l1",
+   "prior_knowledge": "correction",
+   "supplier_context": "absent"
+  }
+ },
+ {
+  "id": "E-005",
+  "coordinates": {
+   "description_type": "generic",
+   "depth": "l2",
+   "prior_knowledge": "nothing",
+   "supplier_context": "misleading"
+  }
+ },
+ {
+  "id": "E-006",
+  "coordinates": {
+   "description_type": "generic",
+   "depth": "l3",
+   "prior_knowledge": "rule",
+   "supplier_context": "matching"
+  }
+ },
+ {
+  "id": "E-007",
+  "coordinates": {
+   "description_type": "sku_only",
+   "depth": "l1",
+   "prior_knowledge": "cache",
+   "supplier_context": "matching"
+  }
+ },
+ {
+  "id": "E-008",
+  "coordinates": {
+   "description_type": "sku_only",
+   "depth": "l2",
+   "prior_knowledge": "correction",
+   "supplier_context": "misleading"
+  }
+ },
+ {
+  "id": "E-009",
+  "coordinates": {
+   "description_type": "sku_only",
+   "depth": "l3",
+   "prior_knowledge": "nothing",
+   "supplier_context": "absent"
+  }
+ },
+ {
+  "id": "E-010",
+  "coordinates": {
+   "description_type": "abbreviation",
+   "depth": "l1",
+   "prior_knowledge": "rule",
+   "supplier_context": "misleading"
+  }
+ },
+ {
+  "id": "E-011",
+  "coordinates": {
+   "description_type": "abbreviation",
+   "depth": "l2",
+   "prior_knowledge": "cache",
+   "supplier_context": "absent"
+  }
+ },
+ {
+  "id": "E-012",
+  "coordinates": {
+   "description_type": "abbreviation",
+   "depth": "l3",
+   "prior_knowledge": "correction",
+   "supplier_context": "matching"
+  }
+ },
+ {
+  "id": "E-013",
+  "coordinates": {
+   "description_type": "very_short",
+   "depth": "l1",
+   "prior_knowledge": "nothing",
+   "supplier_context": "matching"
+  }
+ },
+ {
+  "id": "E-014",
+  "coordinates": {
+   "description_type": "very_short",
+   "depth": "l2",
+   "prior_knowledge": "rule",
+   "supplier_context": "absent"
+  }
+ },
+ {
+  "id": "E-015",
+  "coordinates": {
+   "description_type": "very_short",
+   "depth": "l3",
+   "prior_knowledge": "cache",
+   "supplier_context": "misleading"
+  }
+ },
+ {
+  "id": "E-016",
+  "coordinates": {
+   "description_type": "long",
+   "depth": "l1",
+   "prior_knowledge": "correction",
+   "supplier_context": "matching"
+  }
+ },
+ {
+  "id": "E-017",
+  "coordinates": {
+   "description_type": "long",
+   "depth": "l2",
+   "prior_knowledge": "nothing",
+   "supplier_context": "absent"
+  }
+ },
+ {
+  "id": "E-018",
+  "coordinates": {
+   "description_type": "long",
+   "depth": "l3",
+   "prior_knowledge": "rule",
+   "supplier_context": "misleading"
+  }
+ },
+ {
+  "id": "E-019",
+  "coordinates": {
+   "description_type": "two_languages",
+   "depth": "l1",
+   "prior_knowledge": "cache",
+   "supplier_context": "matching"
+  }
+ },
+ {
+  "id": "E-020",
+  "coordinates": {
+   "description_type": "two_languages",
+   "depth": "l2",
+   "prior_knowledge": "correction",
+   "supplier_context": "absent"
+  }
+ },
+ {
+  "id": "E-021",
+  "coordinates": {
+   "description_type": "two_languages",
+   "depth": "l3",
+   "prior_knowledge": "nothing",
+   "supplier_context": "misleading"
+  }
+ },
+ {
+  "id": "E-022",
+  "coordinates": {
+   "description_type": "service_vs_goods",
+   "depth": "l1",
+   "prior_knowledge": "rule",
+   "supplier_context": "matching"
+  }
+ },
+ {
+  "id": "E-023",
+  "coordinates": {
+   "description_type": "service_vs_goods",
+   "depth": "l2",
+   "prior_knowledge": "cache",
+   "supplier_context": "absent"
+  }
+ },
+ {
+  "id": "E-024",
+  "coordinates": {
+   "description_type": "service_vs_goods",
+   "depth": "l3",
+   "prior_knowledge": "correction",
+   "supplier_context": "misleading"
+  }
+ },
+ {
+  "id": "E-025",
+  "coordinates": {
+   "description_type": "supplier_conflict",
+   "depth": "l1",
+   "prior_knowledge": "nothing",
+   "supplier_context": "matching"
+  }
+ },
+ {
+  "id": "E-026",
+  "coordinates": {
+   "description_type": "supplier_conflict",
+   "depth": "l2",
+   "prior_knowledge": "rule",
+   "supplier_context": "absent"
+  }
+ },
+ {
+  "id": "E-027",
+  "coordinates": {
+   "description_type": "supplier_conflict",
+   "depth": "l3",
+   "prior_knowledge": "cache",
+   "supplier_context": "misleading"
+  }
+ },
+ {
+  "id": "E-028",
+  "coordinates": {
+   "description_type": "off_taxonomy",
+   "depth": "l1",
+   "prior_knowledge": "correction",
+   "supplier_context": "matching"
+  }
+ },
+ {
+  "id": "E-029",
+  "coordinates": {
+   "description_type": "off_taxonomy",
+   "depth": "l2",
+   "prior_knowledge": "nothing",
+   "supplier_context": "absent"
+  }
+ },
+ {
+  "id": "E-030",
+  "coordinates": {
+   "description_type": "off_taxonomy",
+   "depth": "l3",
+   "prior_knowledge": "rule",
+   "supplier_context": "misleading"
+  }
+ },
+ {
+  "id": "E-031",
+  "coordinates": {
+   "depth": "l2",
+   "supplier_context": "matching",
+   "description_type": "clear",
+   "prior_knowledge": "correction"
+  }
+ },
+ {
+  "id": "E-032",
+  "coordinates": {
+   "description_type": "abbreviation",
+   "prior_knowledge": "nothing",
+   "depth": "l2",
+   "supplier_context": "absent"
+  }
+ },
+ {
+  "id": "E-033",
+  "coordinates": {
+   "description_type": "generic",
+   "prior_knowledge": "cache",
+   "depth": "l3",
+   "supplier_context": "misleading"
+  }
+ },
+ {
+  "id": "E-034",
+  "coordinates": {
+   "description_type": "long",
+   "prior_knowledge": "cache",
+   "depth": "l1",
+   "supplier_context": "matching"
+  }
+ },
+ {
+  "id": "E-035",
+  "coordinates": {
+   "description_type": "off_taxonomy",
+   "prior_knowledge": "cache",
+   "depth": "l2",
+   "supplier_context": "absent"
+  }
+ },
+ {
+  "id": "E-036",
+  "coordinates": {
+   "description_type": "service_vs_goods",
+   "prior_knowledge": "nothing",
+   "depth": "l3",
+   "supplier_context": "misleading"
+  }
+ },
+ {
+  "id": "E-037",
+  "coordinates": {
+   "description_type": "sku_only",
+   "prior_knowledge": "rule",
+   "depth": "l1",
+   "supplier_context": "matching"
+  }
+ },
+ {
+  "id": "E-038",
+  "coordinates": {
+   "description_type": "supplier_conflict",
+   "prior_knowledge": "correction",
+   "depth": "l2",
+   "supplier_context": "absent"
+  }
+ },
+ {
+  "id": "E-039",
+  "coordinates": {
+   "description_type": "two_languages",
+   "prior_knowledge": "rule",
+   "depth": "l3",
+   "supplier_context": "misleading"
+  }
+ },
+ {
+  "id": "E-040",
+  "coordinates": {
+   "description_type": "very_short",
+   "prior_knowledge": "correction",
+   "depth": "l1",
+   "supplier_context": "matching"
+  }
+ }
+]

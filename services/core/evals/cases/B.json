@@ -1,0 +1,596 @@
+[
+ {
+  "id": "B-001",
+  "coordinates": {
+   "header_layout": "clean",
+   "file_shape": "csv",
+   "missing_field": "none",
+   "date_format": "iso",
+   "number_format": "plain",
+   "currency_placement": "column"
+  }
+ },
+ {
+  "id": "B-002",
+  "coordinates": {
+   "header_layout": "clean",
+   "file_shape": "xlsx_one",
+   "missing_field": "unit_price",
+   "date_format": "dayfirst",
+   "number_format": "thousands",
+   "currency_placement": "in_amount"
+  }
+ },
+ {
+  "id": "B-003",
+  "coordinates": {
+   "header_layout": "clean",
+   "file_shape": "xlsx_many",
+   "missing_field": "quantity",
+   "date_format": "us",
+   "number_format": "european",
+   "currency_placement": "implicit"
+  }
+ },
+ {
+  "id": "B-004",
+  "coordinates": {
+   "header_layout": "clean",
+   "file_shape": "totals_row",
+   "missing_field": "date",
+   "date_format": "text_month",
+   "number_format": "symbol",
+   "currency_placement": "column"
+  }
+ },
+ {
+  "id": "B-005",
+  "coordinates": {
+   "header_layout": "clean",
+   "file_shape": "merged_cells",
+   "missing_field": "currency",
+   "date_format": "excel_serial",
+   "number_format": "parentheses",
+   "currency_placement": "in_amount"
+  }
+ },
+ {
+  "id": "B-006",
+  "coordinates": {
+   "header_layout": "synonyms",
+   "file_shape": "csv",
+   "missing_field": "supplier",
+   "date_format": "mixed",
+   "number_format": "text_number",
+   "currency_placement": "implicit"
+  }
+ },
+ {
+  "id": "B-007",
+  "coordinates": {
+   "header_layout": "synonyms",
+   "file_shape": "xlsx_one",
+   "missing_field": "none",
+   "date_format": "us",
+   "number_format": "symbol",
+   "currency_placement": "in_amount"
+  }
+ },
+ {
+  "id": "B-008",
+  "coordinates": {
+   "header_layout": "synonyms",
+   "file_shape": "xlsx_many",
+   "missing_field": "unit_price",
+   "date_format": "text_month",
+   "number_format": "parentheses",
+   "currency_placement": "column"
+  }
+ },
+ {
+  "id": "B-009",
+  "coordinates": {
+   "header_layout": "synonyms",
+   "file_shape": "totals_row",
+   "missing_field": "quantity",
+   "date_format": "excel_serial",
+   "number_format": "plain",
+   "currency_placement": "implicit"
+  }
+ },
+ {
+  "id": "B-010",
+  "coordinates": {
+   "header_layout": "synonyms",
+   "file_shape": "merged_cells",
+   "missing_field": "date",
+   "date_format": "iso",
+   "number_format": "thousands",
+   "currency_placement": "implicit"
+  }
+ },
+ {
+  "id": "B-011",
+  "coordinates": {
+   "header_layout": "abbreviations",
+   "file_shape": "csv",
+   "missing_field": "currency",
+   "date_format": "dayfirst",
+   "number_format": "european",
+   "currency_placement": "column"
+  }
+ },
+ {
+  "id": "B-012",
+  "coordinates": {
+   "header_layout": "abbreviations",
+   "file_shape": "xlsx_one",
+   "missing_field": "supplier",
+   "date_format": "iso",
+   "number_format": "parentheses",
+   "currency_placement": "implicit"
+  }
+ },
+ {
+  "id": "B-013",
+  "coordinates": {
+   "header_layout": "abbreviations",
+   "file_shape": "xlsx_many",
+   "missing_field": "none",
+   "date_format": "excel_serial",
+   "number_format": "thousands",
+   "currency_placement": "column"
+  }
+ },
+ {
+  "id": "B-014",
+  "coordinates": {
+   "header_layout": "abbreviations",
+   "file_shape": "totals_row",
+   "missing_field": "unit_price",
+   "date_format": "us",
+   "number_format": "text_number",
+   "currency_placement": "in_amount"
+  }
+ },
+ {
+  "id": "B-015",
+  "coordinates": {
+   "header_layout": "abbreviations",
+   "file_shape": "merged_cells",
+   "missing_field": "quantity",
+   "date_format": "text_month",
+   "number_format": "symbol",
+   "currency_placement": "implicit"
+  }
+ },
+ {
+  "id": "B-016",
+  "coordinates": {
+   "header_layout": "offset",
+   "file_shape": "csv",
+   "missing_field": "date",
+   "date_format": "excel_serial",
+   "number_format": "symbol",
+   "currency_placement": "in_amount"
+  }
+ },
+ {
+  "id": "B-017",
+  "coordinates": {
+   "header_layout": "offset",
+   "file_shape": "xlsx_one",
+   "missing_field": "currency",
+   "date_format": "mixed",
+   "number_format": "plain",
+   "currency_placement": "column"
+  }
+ },
+ {
+  "id": "B-018",
+  "coordinates": {
+   "header_layout": "offset",
+   "file_shape": "xlsx_many",
+   "missing_field": "supplier",
+   "date_format": "dayfirst",
+   "number_format": "text_number",
+   "currency_placement": "implicit"
+  }
+ },
+ {
+  "id": "B-019",
+  "coordinates": {
+   "header_layout": "offset",
+   "file_shape": "totals_row",
+   "missing_field": "none",
+   "date_format": "iso",
+   "number_format": "european",
+   "currency_placement": "in_amount"
+  }
+ },
+ {
+  "id": "B-020",
+  "coordinates": {
+   "header_layout": "offset",
+   "file_shape": "merged_cells",
+   "missing_field": "unit_price",
+   "date_format": "us",
+   "number_format": "plain",
+   "currency_placement": "column"
+  }
+ },
+ {
+  "id": "B-021",
+  "coordinates": {
+   "header_layout": "junk_columns",
+   "file_shape": "csv",
+   "missing_field": "quantity",
+   "date_format": "us",
+   "number_format": "parentheses",
+   "currency_placement": "column"
+  }
+ },
+ {
+  "id": "B-022",
+  "coordinates": {
+   "header_layout": "junk_columns",
+   "file_shape": "xlsx_one",
+   "missing_field": "date",
+   "date_format": "text_month",
+   "number_format": "text_number",
+   "currency_placement": "in_amount"
+  }
+ },
+ {
+  "id": "B-023",
+  "coordinates": {
+   "header_layout": "junk_columns",
+   "file_shape": "xlsx_many",
+   "missing_field": "currency",
+   "date_format": "iso",
+   "number_format": "symbol",
+   "currency_placement": "implicit"
+  }
+ },
+ {
+  "id": "B-024",
+  "coordinates": {
+   "header_layout": "junk_columns",
+   "file_shape": "totals_row",
+   "missing_field": "supplier",
+   "date_format": "mixed",
+   "number_format": "thousands",
+   "currency_placement": "in_amount"
+  }
+ },
+ {
+  "id": "B-025",
+  "coordinates": {
+   "header_layout": "junk_columns",
+   "file_shape": "merged_cells",
+   "missing_field": "none",
+   "date_format": "dayfirst",
+   "number_format": "plain",
+   "currency_placement": "in_amount"
+  }
+ },
+ {
+  "id": "B-026",
+  "coordinates": {
+   "header_layout": "duplicate_names",
+   "file_shape": "csv",
+   "missing_field": "unit_price",
+   "date_format": "text_month",
+   "number_format": "thousands",
+   "currency_placement": "implicit"
+  }
+ },
+ {
+  "id": "B-027",
+  "coordinates": {
+   "header_layout": "duplicate_names",
+   "file_shape": "xlsx_one",
+   "missing_field": "quantity",
+   "date_format": "excel_serial",
+   "number_format": "european",
+   "currency_placement": "in_amount"
+  }
+ },
+ {
+  "id": "B-028",
+  "coordinates": {
+   "header_layout": "duplicate_names",
+   "file_shape": "xlsx_many",
+   "missing_field": "date",
+   "date_format": "mixed",
+   "number_format": "parentheses",
+   "currency_placement": "column"
+  }
+ },
+ {
+  "id": "B-029",
+  "coordinates": {
+   "header_layout": "duplicate_names",
+   "file_shape": "totals_row",
+   "missing_field": "currency",
+   "date_format": "dayfirst",
+   "number_format": "parentheses",
+   "currency_placement": "in_amount"
+  }
+ },
+ {
+  "id": "B-030",
+  "coordinates": {
+   "header_layout": "duplicate_names",
+   "file_shape": "merged_cells",
+   "missing_field": "supplier",
+   "date_format": "us",
+   "number_format": "text_number",
+   "currency_placement": "column"
+  }
+ },
+ {
+  "id": "B-031",
+  "coordinates": {
+   "header_layout": "no_headers",
+   "file_shape": "csv",
+   "missing_field": "none",
+   "date_format": "text_month",
+   "number_format": "plain",
+   "currency_placement": "implicit"
+  }
+ },
+ {
+  "id": "B-032",
+  "coordinates": {
+   "header_layout": "no_headers",
+   "file_shape": "xlsx_one",
+   "missing_field": "unit_price",
+   "date_format": "excel_serial",
+   "number_format": "european",
+   "currency_placement": "in_amount"
+  }
+ },
+ {
+  "id": "B-033",
+  "coordinates": {
+   "header_layout": "no_headers",
+   "file_shape": "xlsx_many",
+   "missing_field": "quantity",
+   "date_format": "mixed",
+   "number_format": "symbol",
+   "currency_placement": "column"
+  }
+ },
+ {
+  "id": "B-034",
+  "coordinates": {
+   "header_layout": "no_headers",
+   "file_shape": "totals_row",
+   "missing_field": "date",
+   "date_format": "dayfirst",
+   "number_format": "symbol",
+   "currency_placement": "column"
+  }
+ },
+ {
+  "id": "B-035",
+  "coordinates": {
+   "header_layout": "no_headers",
+   "file_shape": "merged_cells",
+   "missing_field": "currency",
+   "date_format": "us",
+   "number_format": "thousands",
+   "currency_placement": "in_amount"
+  }
+ },
+ {
+  "id": "B-036",
+  "coordinates": {
+   "date_format": "excel_serial",
+   "number_format": "text_number",
+   "header_layout": "clean",
+   "file_shape": "csv",
+   "missing_field": "supplier",
+   "currency_placement": "implicit"
+  }
+ },
+ {
+  "id": "B-037",
+  "coordinates": {
+   "date_format": "iso",
+   "number_format": "text_number",
+   "header_layout": "no_headers",
+   "file_shape": "xlsx_one",
+   "missing_field": "quantity",
+   "currency_placement": "column"
+  }
+ },
+ {
+  "id": "B-038",
+  "coordinates": {
+   "date_format": "mixed",
+   "number_format": "european",
+   "header_layout": "abbreviations",
+   "file_shape": "merged_cells",
+   "missing_field": "date",
+   "currency_placement": "in_amount"
+  }
+ },
+ {
+  "id": "B-039",
+  "coordinates": {
+   "date_format": "text_month",
+   "number_format": "european",
+   "header_layout": "offset",
+   "file_shape": "totals_row",
+   "missing_field": "supplier",
+   "currency_placement": "implicit"
+  }
+ },
+ {
+  "id": "B-040",
+  "coordinates": {
+   "file_shape": "xlsx_many",
+   "currency_placement": "in_amount",
+   "header_layout": "junk_columns",
+   "missing_field": "unit_price",
+   "date_format": "excel_serial",
+   "number_format": "symbol"
+  }
+ },
+ {
+  "id": "B-041",
+  "coordinates": {
+   "file_shape": "xlsx_many",
+   "number_format": "plain",
+   "header_layout": "duplicate_names",
+   "missing_field": "supplier",
+   "date_format": "iso",
+   "currency_placement": "in_amount"
+  }
+ },
+ {
+  "id": "B-042",
+  "coordinates": {
+   "header_layout": "abbreviations",
+   "number_format": "plain",
+   "file_shape": "xlsx_one",
+   "missing_field": "date",
+   "date_format": "us",
+   "currency_placement": "implicit"
+  }
+ },
+ {
+  "id": "B-043",
+  "coordinates": {
+   "header_layout": "clean",
+   "date_format": "mixed",
+   "file_shape": "xlsx_many",
+   "missing_field": "none",
+   "number_format": "parentheses",
+   "currency_placement": "column"
+  }
+ },
+ {
+  "id": "B-044",
+  "coordinates": {
+   "header_layout": "duplicate_names",
+   "missing_field": "none",
+   "file_shape": "totals_row",
+   "date_format": "dayfirst",
+   "number_format": "symbol",
+   "currency_placement": "in_amount"
+  }
+ },
+ {
+  "id": "B-045",
+  "coordinates": {
+   "header_layout": "junk_columns",
+   "number_format": "european",
+   "file_shape": "merged_cells",
+   "missing_field": "quantity",
+   "date_format": "dayfirst",
+   "currency_placement": "implicit"
+  }
+ },
+ {
+  "id": "B-046",
+  "coordinates": {
+   "header_layout": "no_headers",
+   "missing_field": "supplier",
+   "file_shape": "csv",
+   "date_format": "text_month",
+   "number_format": "symbol",
+   "currency_placement": "column"
+  }
+ },
+ {
+  "id": "B-047",
+  "coordinates": {
+   "header_layout": "no_headers",
+   "number_format": "parentheses",
+   "file_shape": "xlsx_one",
+   "missing_field": "currency",
+   "date_format": "text_month",
+   "currency_placement": "in_amount"
+  }
+ },
+ {
+  "id": "B-048",
+  "coordinates": {
+   "header_layout": "offset",
+   "missing_field": "quantity",
+   "file_shape": "xlsx_many",
+   "date_format": "mixed",
+   "number_format": "thousands",
+   "currency_placement": "implicit"
+  }
+ },
+ {
+  "id": "B-049",
+  "coordinates": {
+   "header_layout": "offset",
+   "number_format": "parentheses",
+   "file_shape": "totals_row",
+   "missing_field": "none",
+   "date_format": "iso",
+   "currency_placement": "column"
+  }
+ },
+ {
+  "id": "B-050",
+  "coordinates": {
+   "header_layout": "synonyms",
+   "date_format": "dayfirst",
+   "file_shape": "merged_cells",
+   "missing_field": "currency",
+   "number_format": "european",
+   "currency_placement": "in_amount"
+  }
+ },
+ {
+  "id": "B-051",
+  "coordinates": {
+   "missing_field": "currency",
+   "number_format": "text_number",
+   "header_layout": "synonyms",
+   "file_shape": "csv",
+   "date_format": "us",
+   "currency_placement": "implicit"
+  }
+ },
+ {
+  "id": "B-052",
+  "coordinates": {
+   "missing_field": "none",
+   "number_format": "text_number",
+   "header_layout": "abbreviations",
+   "file_shape": "xlsx_one",
+   "date_format": "text_month",
+   "currency_placement": "column"
+  }
+ },
+ {
+  "id": "B-053",
+  "coordinates": {
+   "missing_field": "unit_price",
+   "date_format": "iso",
+   "header_layout": "offset",
+   "file_shape": "xlsx_many",
+   "number_format": "parentheses",
+   "currency_placement": "in_amount"
+  }
+ },
+ {
+  "id": "B-054",
+  "coordinates": {
+   "missing_field": "unit_price",
+   "date_format": "mixed",
+   "header_layout": "junk_columns",
+   "file_shape": "totals_row",
+   "number_format": "text_number",
+   "currency_placement": "implicit"
+  }
+ }
+]

@@ -1,0 +1,1666 @@
+[
+ {
+  "id": "A-001",
+  "coordinates": {
+   "question": "tree",
+   "data_shape": "one_supplier",
+   "date_range": "none",
+   "business_unit": "none",
+   "category": "none",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-002",
+  "coordinates": {
+   "question": "tree",
+   "data_shape": "many",
+   "date_range": "inside",
+   "business_unit": "with_data",
+   "category": "l1",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-003",
+  "coordinates": {
+   "question": "tree",
+   "data_shape": "ties",
+   "date_range": "boundaries",
+   "business_unit": "without_data",
+   "category": "l2",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-004",
+  "coordinates": {
+   "question": "tree",
+   "data_shape": "dominant",
+   "date_range": "from_only",
+   "business_unit": "unassigned",
+   "category": "l3",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-005",
+  "coordinates": {
+   "question": "tree",
+   "data_shape": "long_tail",
+   "date_range": "to_only",
+   "business_unit": "unknown",
+   "category": "unclassified",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-006",
+  "coordinates": {
+   "question": "tree",
+   "data_shape": "unclassified",
+   "date_range": "reversed",
+   "business_unit": "odd_chars",
+   "category": "no_spend",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-007",
+  "coordinates": {
+   "question": "tree",
+   "data_shape": "multi_currency",
+   "date_range": "outside",
+   "business_unit": "none",
+   "category": "unknown",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-008",
+  "coordinates": {
+   "question": "tree",
+   "data_shape": "credit_notes",
+   "date_range": "single_day",
+   "business_unit": "with_data",
+   "category": "none",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-009",
+  "coordinates": {
+   "question": "tree",
+   "data_shape": "zero_qty",
+   "date_range": "none",
+   "business_unit": "without_data",
+   "category": "l1",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-010",
+  "coordinates": {
+   "question": "tree",
+   "data_shape": "no_dates",
+   "date_range": "inside",
+   "business_unit": "unassigned",
+   "category": "l2",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-011",
+  "coordinates": {
+   "question": "tree",
+   "data_shape": "one_month",
+   "date_range": "boundaries",
+   "business_unit": "unknown",
+   "category": "l3",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-012",
+  "coordinates": {
+   "question": "tree",
+   "data_shape": "two_years",
+   "date_range": "from_only",
+   "business_unit": "odd_chars",
+   "category": "unclassified",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-013",
+  "coordinates": {
+   "question": "tree",
+   "data_shape": "empty",
+   "date_range": "to_only",
+   "business_unit": "none",
+   "category": "no_spend",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-014",
+  "coordinates": {
+   "question": "top",
+   "data_shape": "one_supplier",
+   "date_range": "reversed",
+   "business_unit": "with_data",
+   "category": "unknown",
+   "limit": "default",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-015",
+  "coordinates": {
+   "question": "top",
+   "data_shape": "many",
+   "date_range": "outside",
+   "business_unit": "without_data",
+   "category": "none",
+   "limit": "over",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-016",
+  "coordinates": {
+   "question": "top",
+   "data_shape": "ties",
+   "date_range": "single_day",
+   "business_unit": "unassigned",
+   "category": "l1",
+   "limit": "one",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-017",
+  "coordinates": {
+   "question": "top",
+   "data_shape": "dominant",
+   "date_range": "none",
+   "business_unit": "unknown",
+   "category": "l2",
+   "limit": "default",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-018",
+  "coordinates": {
+   "question": "top",
+   "data_shape": "long_tail",
+   "date_range": "inside",
+   "business_unit": "odd_chars",
+   "category": "l3",
+   "limit": "over",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-019",
+  "coordinates": {
+   "question": "top",
+   "data_shape": "unclassified",
+   "date_range": "boundaries",
+   "business_unit": "none",
+   "category": "unclassified",
+   "limit": "one",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-020",
+  "coordinates": {
+   "question": "top",
+   "data_shape": "multi_currency",
+   "date_range": "from_only",
+   "business_unit": "with_data",
+   "category": "no_spend",
+   "limit": "default",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-021",
+  "coordinates": {
+   "question": "top",
+   "data_shape": "credit_notes",
+   "date_range": "to_only",
+   "business_unit": "without_data",
+   "category": "unknown",
+   "limit": "over",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-022",
+  "coordinates": {
+   "question": "top",
+   "data_shape": "zero_qty",
+   "date_range": "reversed",
+   "business_unit": "unassigned",
+   "category": "none",
+   "limit": "one",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-023",
+  "coordinates": {
+   "question": "top",
+   "data_shape": "no_dates",
+   "date_range": "outside",
+   "business_unit": "unknown",
+   "category": "l1",
+   "limit": "default",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-024",
+  "coordinates": {
+   "question": "top",
+   "data_shape": "one_month",
+   "date_range": "single_day",
+   "business_unit": "odd_chars",
+   "category": "l2",
+   "limit": "over",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-025",
+  "coordinates": {
+   "question": "top",
+   "data_shape": "two_years",
+   "date_range": "none",
+   "business_unit": "with_data",
+   "category": "l3",
+   "limit": "one",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-026",
+  "coordinates": {
+   "question": "top",
+   "data_shape": "empty",
+   "date_range": "inside",
+   "business_unit": "without_data",
+   "category": "unclassified",
+   "limit": "default",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-027",
+  "coordinates": {
+   "question": "count",
+   "data_shape": "one_supplier",
+   "date_range": "boundaries",
+   "business_unit": "unassigned",
+   "category": "no_spend",
+   "limit": "n/a",
+   "level": "l3",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-028",
+  "coordinates": {
+   "question": "count",
+   "data_shape": "many",
+   "date_range": "from_only",
+   "business_unit": "unknown",
+   "category": "unknown",
+   "limit": "n/a",
+   "level": "l1",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-029",
+  "coordinates": {
+   "question": "count",
+   "data_shape": "ties",
+   "date_range": "to_only",
+   "business_unit": "odd_chars",
+   "category": "none",
+   "limit": "n/a",
+   "level": "l2",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-030",
+  "coordinates": {
+   "question": "count",
+   "data_shape": "dominant",
+   "date_range": "reversed",
+   "business_unit": "none",
+   "category": "l1",
+   "limit": "n/a",
+   "level": "l3",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-031",
+  "coordinates": {
+   "question": "count",
+   "data_shape": "long_tail",
+   "date_range": "outside",
+   "business_unit": "with_data",
+   "category": "l2",
+   "limit": "n/a",
+   "level": "l1",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-032",
+  "coordinates": {
+   "question": "count",
+   "data_shape": "unclassified",
+   "date_range": "single_day",
+   "business_unit": "without_data",
+   "category": "l3",
+   "limit": "n/a",
+   "level": "l2",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-033",
+  "coordinates": {
+   "question": "count",
+   "data_shape": "multi_currency",
+   "date_range": "none",
+   "business_unit": "unassigned",
+   "category": "unclassified",
+   "limit": "n/a",
+   "level": "l3",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-034",
+  "coordinates": {
+   "question": "count",
+   "data_shape": "credit_notes",
+   "date_range": "inside",
+   "business_unit": "unknown",
+   "category": "no_spend",
+   "limit": "n/a",
+   "level": "l1",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-035",
+  "coordinates": {
+   "question": "count",
+   "data_shape": "zero_qty",
+   "date_range": "boundaries",
+   "business_unit": "odd_chars",
+   "category": "unknown",
+   "limit": "n/a",
+   "level": "l2",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-036",
+  "coordinates": {
+   "question": "count",
+   "data_shape": "no_dates",
+   "date_range": "from_only",
+   "business_unit": "none",
+   "category": "none",
+   "limit": "n/a",
+   "level": "l3",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-037",
+  "coordinates": {
+   "question": "count",
+   "data_shape": "one_month",
+   "date_range": "to_only",
+   "business_unit": "with_data",
+   "category": "l1",
+   "limit": "n/a",
+   "level": "l1",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-038",
+  "coordinates": {
+   "question": "count",
+   "data_shape": "two_years",
+   "date_range": "reversed",
+   "business_unit": "without_data",
+   "category": "l2",
+   "limit": "n/a",
+   "level": "l2",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-039",
+  "coordinates": {
+   "question": "count",
+   "data_shape": "empty",
+   "date_range": "outside",
+   "business_unit": "unassigned",
+   "category": "l3",
+   "limit": "n/a",
+   "level": "l3",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-040",
+  "coordinates": {
+   "question": "trend",
+   "data_shape": "one_supplier",
+   "date_range": "single_day",
+   "business_unit": "unknown",
+   "category": "unclassified",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "unknown",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-041",
+  "coordinates": {
+   "question": "trend",
+   "data_shape": "many",
+   "date_range": "none",
+   "business_unit": "odd_chars",
+   "category": "no_spend",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "one_supplier",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-042",
+  "coordinates": {
+   "question": "trend",
+   "data_shape": "ties",
+   "date_range": "inside",
+   "business_unit": "none",
+   "category": "unknown",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "several_suppliers",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-043",
+  "coordinates": {
+   "question": "trend",
+   "data_shape": "dominant",
+   "date_range": "boundaries",
+   "business_unit": "with_data",
+   "category": "none",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "one_month",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-044",
+  "coordinates": {
+   "question": "trend",
+   "data_shape": "long_tail",
+   "date_range": "from_only",
+   "business_unit": "without_data",
+   "category": "l1",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "many_months",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-045",
+  "coordinates": {
+   "question": "trend",
+   "data_shape": "unclassified",
+   "date_range": "to_only",
+   "business_unit": "unassigned",
+   "category": "l2",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "unknown",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-046",
+  "coordinates": {
+   "question": "trend",
+   "data_shape": "multi_currency",
+   "date_range": "reversed",
+   "business_unit": "unknown",
+   "category": "l3",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "one_supplier",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-047",
+  "coordinates": {
+   "question": "trend",
+   "data_shape": "credit_notes",
+   "date_range": "outside",
+   "business_unit": "odd_chars",
+   "category": "unclassified",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "several_suppliers",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-048",
+  "coordinates": {
+   "question": "trend",
+   "data_shape": "zero_qty",
+   "date_range": "single_day",
+   "business_unit": "none",
+   "category": "no_spend",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "one_month",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-049",
+  "coordinates": {
+   "question": "trend",
+   "data_shape": "no_dates",
+   "date_range": "none",
+   "business_unit": "with_data",
+   "category": "unknown",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "many_months",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-050",
+  "coordinates": {
+   "question": "trend",
+   "data_shape": "one_month",
+   "date_range": "inside",
+   "business_unit": "without_data",
+   "category": "none",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "unknown",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-051",
+  "coordinates": {
+   "question": "trend",
+   "data_shape": "two_years",
+   "date_range": "boundaries",
+   "business_unit": "unassigned",
+   "category": "l1",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "one_supplier",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-052",
+  "coordinates": {
+   "question": "trend",
+   "data_shape": "empty",
+   "date_range": "from_only",
+   "business_unit": "unknown",
+   "category": "l2",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "several_suppliers",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-053",
+  "coordinates": {
+   "question": "tail",
+   "data_shape": "one_supplier",
+   "date_range": "to_only",
+   "business_unit": "odd_chars",
+   "category": "l3",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "default",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-054",
+  "coordinates": {
+   "question": "tail",
+   "data_shape": "many",
+   "date_range": "reversed",
+   "business_unit": "none",
+   "category": "unclassified",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "high",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-055",
+  "coordinates": {
+   "question": "tail",
+   "data_shape": "ties",
+   "date_range": "outside",
+   "business_unit": "with_data",
+   "category": "no_spend",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "low",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-056",
+  "coordinates": {
+   "question": "tail",
+   "data_shape": "dominant",
+   "date_range": "single_day",
+   "business_unit": "without_data",
+   "category": "unknown",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "default",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-057",
+  "coordinates": {
+   "question": "tail",
+   "data_shape": "long_tail",
+   "date_range": "none",
+   "business_unit": "unassigned",
+   "category": "none",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "high",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-058",
+  "coordinates": {
+   "question": "tail",
+   "data_shape": "unclassified",
+   "date_range": "inside",
+   "business_unit": "unknown",
+   "category": "l1",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "low",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-059",
+  "coordinates": {
+   "question": "tail",
+   "data_shape": "multi_currency",
+   "date_range": "boundaries",
+   "business_unit": "odd_chars",
+   "category": "l2",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "default",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-060",
+  "coordinates": {
+   "question": "tail",
+   "data_shape": "credit_notes",
+   "date_range": "from_only",
+   "business_unit": "none",
+   "category": "l3",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "high",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-061",
+  "coordinates": {
+   "question": "tail",
+   "data_shape": "zero_qty",
+   "date_range": "to_only",
+   "business_unit": "with_data",
+   "category": "unclassified",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "low",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-062",
+  "coordinates": {
+   "question": "tail",
+   "data_shape": "no_dates",
+   "date_range": "reversed",
+   "business_unit": "without_data",
+   "category": "no_spend",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "default",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-063",
+  "coordinates": {
+   "question": "tail",
+   "data_shape": "one_month",
+   "date_range": "outside",
+   "business_unit": "unassigned",
+   "category": "unknown",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "high",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-064",
+  "coordinates": {
+   "question": "tail",
+   "data_shape": "two_years",
+   "date_range": "single_day",
+   "business_unit": "unknown",
+   "category": "none",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "low",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-065",
+  "coordinates": {
+   "question": "tail",
+   "data_shape": "empty",
+   "date_range": "none",
+   "business_unit": "odd_chars",
+   "category": "l1",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "default",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-066",
+  "coordinates": {
+   "question": "summary",
+   "data_shape": "one_supplier",
+   "date_range": "inside",
+   "business_unit": "without_data",
+   "category": "l2",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-067",
+  "coordinates": {
+   "question": "summary",
+   "data_shape": "many",
+   "date_range": "boundaries",
+   "business_unit": "unassigned",
+   "category": "l3",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-068",
+  "coordinates": {
+   "question": "summary",
+   "data_shape": "ties",
+   "date_range": "from_only",
+   "business_unit": "unknown",
+   "category": "unclassified",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-069",
+  "coordinates": {
+   "question": "summary",
+   "data_shape": "dominant",
+   "date_range": "to_only",
+   "business_unit": "odd_chars",
+   "category": "no_spend",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-070",
+  "coordinates": {
+   "question": "summary",
+   "data_shape": "long_tail",
+   "date_range": "reversed",
+   "business_unit": "none",
+   "category": "unknown",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-071",
+  "coordinates": {
+   "question": "summary",
+   "data_shape": "unclassified",
+   "date_range": "outside",
+   "business_unit": "with_data",
+   "category": "none",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-072",
+  "coordinates": {
+   "question": "summary",
+   "data_shape": "multi_currency",
+   "date_range": "single_day",
+   "business_unit": "without_data",
+   "category": "l1",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-073",
+  "coordinates": {
+   "question": "summary",
+   "data_shape": "credit_notes",
+   "date_range": "none",
+   "business_unit": "unassigned",
+   "category": "l2",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-074",
+  "coordinates": {
+   "question": "summary",
+   "data_shape": "zero_qty",
+   "date_range": "inside",
+   "business_unit": "unknown",
+   "category": "l3",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-075",
+  "coordinates": {
+   "question": "summary",
+   "data_shape": "no_dates",
+   "date_range": "boundaries",
+   "business_unit": "odd_chars",
+   "category": "unclassified",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-076",
+  "coordinates": {
+   "question": "summary",
+   "data_shape": "one_month",
+   "date_range": "from_only",
+   "business_unit": "none",
+   "category": "no_spend",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-077",
+  "coordinates": {
+   "question": "summary",
+   "data_shape": "two_years",
+   "date_range": "to_only",
+   "business_unit": "none",
+   "category": "unknown",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-078",
+  "coordinates": {
+   "question": "summary",
+   "data_shape": "empty",
+   "date_range": "reversed",
+   "business_unit": "with_data",
+   "category": "none",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-079",
+  "coordinates": {
+   "question": "drill",
+   "data_shape": "one_supplier",
+   "date_range": "outside",
+   "business_unit": "none",
+   "category": "l1",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "all",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-080",
+  "coordinates": {
+   "question": "drill",
+   "data_shape": "many",
+   "date_range": "single_day",
+   "business_unit": "with_data",
+   "category": "l2",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "supplier",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-081",
+  "coordinates": {
+   "question": "drill",
+   "data_shape": "ties",
+   "date_range": "none",
+   "business_unit": "without_data",
+   "category": "l3",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "category",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-082",
+  "coordinates": {
+   "question": "drill",
+   "data_shape": "dominant",
+   "date_range": "inside",
+   "business_unit": "unassigned",
+   "category": "unclassified",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "month",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-083",
+  "coordinates": {
+   "question": "drill",
+   "data_shape": "long_tail",
+   "date_range": "boundaries",
+   "business_unit": "unknown",
+   "category": "no_spend",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "item",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-084",
+  "coordinates": {
+   "question": "drill",
+   "data_shape": "unclassified",
+   "date_range": "from_only",
+   "business_unit": "odd_chars",
+   "category": "unknown",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "file",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-085",
+  "coordinates": {
+   "question": "drill",
+   "data_shape": "multi_currency",
+   "date_range": "to_only",
+   "business_unit": "none",
+   "category": "none",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "all",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-086",
+  "coordinates": {
+   "question": "drill",
+   "data_shape": "credit_notes",
+   "date_range": "reversed",
+   "business_unit": "with_data",
+   "category": "l1",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "supplier",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-087",
+  "coordinates": {
+   "question": "drill",
+   "data_shape": "zero_qty",
+   "date_range": "outside",
+   "business_unit": "without_data",
+   "category": "l2",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "category",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-088",
+  "coordinates": {
+   "question": "drill",
+   "data_shape": "no_dates",
+   "date_range": "single_day",
+   "business_unit": "unassigned",
+   "category": "l3",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "month",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-089",
+  "coordinates": {
+   "question": "drill",
+   "data_shape": "one_month",
+   "date_range": "none",
+   "business_unit": "unknown",
+   "category": "unclassified",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "item",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-090",
+  "coordinates": {
+   "question": "drill",
+   "data_shape": "two_years",
+   "date_range": "inside",
+   "business_unit": "odd_chars",
+   "category": "no_spend",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "file",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-091",
+  "coordinates": {
+   "question": "drill",
+   "data_shape": "empty",
+   "date_range": "boundaries",
+   "business_unit": "none",
+   "category": "unknown",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "all",
+   "export_view": "n/a"
+  }
+ },
+ {
+  "id": "A-092",
+  "coordinates": {
+   "question": "export",
+   "data_shape": "one_supplier",
+   "date_range": "from_only",
+   "business_unit": "with_data",
+   "category": "none",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "top"
+  }
+ },
+ {
+  "id": "A-093",
+  "coordinates": {
+   "question": "export",
+   "data_shape": "many",
+   "date_range": "to_only",
+   "business_unit": "without_data",
+   "category": "l1",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "count"
+  }
+ },
+ {
+  "id": "A-094",
+  "coordinates": {
+   "question": "export",
+   "data_shape": "ties",
+   "date_range": "reversed",
+   "business_unit": "unassigned",
+   "category": "l2",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "tail"
+  }
+ },
+ {
+  "id": "A-095",
+  "coordinates": {
+   "question": "export",
+   "data_shape": "dominant",
+   "date_range": "outside",
+   "business_unit": "unknown",
+   "category": "l3",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "trend"
+  }
+ },
+ {
+  "id": "A-096",
+  "coordinates": {
+   "question": "export",
+   "data_shape": "long_tail",
+   "date_range": "single_day",
+   "business_unit": "odd_chars",
+   "category": "unclassified",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "lines"
+  }
+ },
+ {
+  "id": "A-097",
+  "coordinates": {
+   "question": "export",
+   "data_shape": "unclassified",
+   "date_range": "none",
+   "business_unit": "none",
+   "category": "no_spend",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "tree"
+  }
+ },
+ {
+  "id": "A-098",
+  "coordinates": {
+   "question": "export",
+   "data_shape": "multi_currency",
+   "date_range": "inside",
+   "business_unit": "with_data",
+   "category": "unknown",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "top"
+  }
+ },
+ {
+  "id": "A-099",
+  "coordinates": {
+   "question": "export",
+   "data_shape": "credit_notes",
+   "date_range": "boundaries",
+   "business_unit": "without_data",
+   "category": "none",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "count"
+  }
+ },
+ {
+  "id": "A-100",
+  "coordinates": {
+   "question": "export",
+   "data_shape": "zero_qty",
+   "date_range": "from_only",
+   "business_unit": "unassigned",
+   "category": "l1",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "tail"
+  }
+ },
+ {
+  "id": "A-101",
+  "coordinates": {
+   "question": "export",
+   "data_shape": "no_dates",
+   "date_range": "to_only",
+   "business_unit": "unknown",
+   "category": "l2",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "trend"
+  }
+ },
+ {
+  "id": "A-102",
+  "coordinates": {
+   "question": "export",
+   "data_shape": "one_month",
+   "date_range": "reversed",
+   "business_unit": "odd_chars",
+   "category": "l3",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "lines"
+  }
+ },
+ {
+  "id": "A-103",
+  "coordinates": {
+   "question": "export",
+   "data_shape": "two_years",
+   "date_range": "outside",
+   "business_unit": "none",
+   "category": "l2",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "tree"
+  }
+ },
+ {
+  "id": "A-104",
+  "coordinates": {
+   "question": "export",
+   "data_shape": "empty",
+   "date_range": "single_day",
+   "business_unit": "with_data",
+   "category": "no_spend",
+   "limit": "n/a",
+   "level": "n/a",
+   "threshold": "n/a",
+   "item_choice": "n/a",
+   "drill_by": "n/a",
+   "export_view": "top"
+  }
+ }
+]

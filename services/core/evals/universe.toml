@@ -1,0 +1,343 @@
+# The universe of questions we test, per family.
+#   core = true   -> full cross product with every other core dimension (every cell gets a case)
+#   core = false  -> covered pairwise: every pair of values of any two dimensions appears together
+#   applies_to    -> the dimension only exists for those values of the family's `selector`
+#   pair_with     -> pairwise coverage is only required against these dimensions (default: all);
+#                    [] means: just make sure every value is used, spread across the core rows
+# Every dimension ends with an explicit "other / invalid" style value, so the grid has no hole.
+
+# ---------------------------------------------------------------- A. Analytics questions
+[A]
+title = "Analytics questions (M6 dashboards, drill-down, export)"
+selector = "question"
+golden = "Computed by a plain-Python oracle from the planted rows"
+
+[A.question]
+core = true
+values = [
+  { id = "tree", text = "Spend by category tree: where the money goes, by level" },
+  { id = "top", text = "Top suppliers with share of spend" },
+  { id = "count", text = "Suppliers per category: how fragmented each category is" },
+  { id = "trend", text = "Price trend per item, by month and supplier" },
+  { id = "tail", text = "Tail spend: how much sits with the long tail of suppliers" },
+  { id = "summary", text = "Headline totals, unclassified spend, date range" },
+  { id = "drill", text = "Drill-down: the lines behind a number, and their source row" },
+  { id = "export", text = "CSV export of a view" },
+]
+
+[A.data_shape]
+core = true
+values = [
+  { id = "one_supplier", text = "A single supplier" },
+  { id = "many", text = "Many suppliers, distinct spend" },
+  { id = "ties", text = "Several suppliers with exactly equal spend" },
+  { id = "dominant", text = "One supplier above 80% of spend" },
+  { id = "long_tail", text = "A few large suppliers and a long tail of tiny ones" },
+  { id = "unclassified", text = "No line has a category" },
+  { id = "multi_currency", text = "Lines in several currencies, converted to base" },
+  { id = "credit_notes", text = "Negative amounts (credit notes) mixed in" },
+  { id = "zero_qty", text = "Zero or missing quantities and prices" },
+  { id = "no_dates", text = "Some or all lines have no date" },
+  { id = "one_month", text = "All spend inside one month" },
+  { id = "two_years", text = "24 months of spend" },
+  { id = "empty", text = "No spend lines at all" },
+]
+
+[A.date_range]
+core = false
+values = [
+  { id = "none", text = "No date filter" },
+  { id = "inside", text = "A range strictly inside the data" },
+  { id = "boundaries", text = "From the exact first day to the exact last day" },
+  { id = "from_only", text = "Open-ended: from a date, no end" },
+  { id = "to_only", text = "Open-ended: up to a date, no start" },
+  { id = "reversed", text = "From is after to" },
+  { id = "outside", text = "A range with no data in it" },
+  { id = "single_day", text = "One day only" },
+]
+
+[A.business_unit]
+core = false
+values = [
+  { id = "none", text = "No business unit filter" },
+  { id = "with_data", text = "A unit that has spend" },
+  { id = "without_data", text = "A real unit name with no spend in this range" },
+  { id = "unassigned", text = "The '(none)' bucket for lines without a unit" },
+  { id = "unknown", text = "A name that does not exist" },
+  { id = "odd_chars", text = "Name with quotes, accents, % and ;" },
+]
+
+[A.category]
+core = false
+values = [
+  { id = "none", text = "No category filter" },
+  { id = "l1", text = "A level 1 code" },
+  { id = "l2", text = "A level 2 code" },
+  { id = "l3", text = "A level 3 code" },
+  { id = "unclassified", text = "UNCLASSIFIED" },
+  { id = "no_spend", text = "A valid code with no spend" },
+  { id = "unknown", text = "A code that is not in the taxonomy" },
+]
+
+[A.limit]
+core = false
+pair_with = []
+applies_to = ["top"]
+values = [
+  { id = "one", text = "limit = 1" },
+  { id = "default", text = "default (20)" },
+  { id = "over", text = "larger than the number of suppliers" },
+]
+
+[A.level]
+core = false
+pair_with = []
+applies_to = ["count"]
+values = [
+  { id = "l1", text = "level 1" },
+  { id = "l2", text = "level 2" },
+  { id = "l3", text = "level 3 (default)" },
+]
+
+[A.threshold]
+core = false
+pair_with = []
+applies_to = ["tail"]
+values = [
+  { id = "low", text = "0.5" },
+  { id = "default", text = "0.8 (default)" },
+  { id = "high", text = "0.95" },
+]
+
+[A.item_choice]
+core = false
+pair_with = []
+applies_to = ["trend"]
+values = [
+  { id = "one_supplier", text = "An item bought from one supplier only" },
+  { id = "several_suppliers", text = "An item bought from several suppliers" },
+  { id = "one_month", text = "An item bought in a single month" },
+  { id = "many_months", text = "An item bought across many months" },
+  { id = "unknown", text = "An item key that does not exist" },
+]
+
+[A.drill_by]
+core = false
+pair_with = []
+applies_to = ["drill"]
+values = [
+  { id = "all", text = "All lines" },
+  { id = "supplier", text = "Lines of one supplier" },
+  { id = "category", text = "Lines of one category" },
+  { id = "month", text = "Lines of one month" },
+  { id = "item", text = "Lines of one item" },
+  { id = "file", text = "Lines of one source file" },
+]
+
+[A.export_view]
+core = false
+pair_with = []
+applies_to = ["export"]
+values = [
+  { id = "tree", text = "category-tree" },
+  { id = "top", text = "top-suppliers" },
+  { id = "count", text = "supplier-count" },
+  { id = "tail", text = "tail-spend" },
+  { id = "trend", text = "price-trend" },
+  { id = "lines", text = "lines" },
+]
+
+# ---------------------------------------------------------------- B. Column mapping
+[B]
+title = "Column mapping for tabular files (CSV, XLSX)"
+golden = "The true field-to-column mapping and the true parsed rows from the generator"
+
+[B.header_layout]
+core = true
+values = [
+  { id = "clean", text = "Clear standard headers" },
+  { id = "synonyms", text = "Synonyms: vendor, payee, party, narration" },
+  { id = "abbreviations", text = "Abbreviations: qty, uom, amt, po no." },
+  { id = "offset", text = "Title rows above the header row" },
+  { id = "junk_columns", text = "Blank and irrelevant columns between real ones" },
+  { id = "duplicate_names", text = "Two columns with the same header" },
+  { id = "no_headers", text = "No header row at all" },
+]
+
+[B.file_shape]
+core = true
+values = [
+  { id = "csv", text = "CSV" },
+  { id = "xlsx_one", text = "XLSX, one sheet" },
+  { id = "xlsx_many", text = "XLSX, several sheets, data not on the first" },
+  { id = "totals_row", text = "A totals row at the bottom" },
+  { id = "merged_cells", text = "Merged cells in the header or body" },
+]
+
+[B.missing_field]
+core = false
+values = [
+  { id = "none", text = "All fields present" },
+  { id = "unit_price", text = "No unit price column" },
+  { id = "quantity", text = "No quantity column" },
+  { id = "date", text = "No date column" },
+  { id = "currency", text = "No currency column" },
+  { id = "supplier", text = "No supplier column" },
+]
+
+[B.date_format]
+core = false
+values = [
+  { id = "iso", text = "2025-03-07" },
+  { id = "dayfirst", text = "07/03/2025 meaning 7 March" },
+  { id = "us", text = "03/07/2025 meaning 7 March" },
+  { id = "text_month", text = "7 Mar 2025" },
+  { id = "excel_serial", text = "Excel serial number" },
+  { id = "mixed", text = "Two formats in one column" },
+]
+
+[B.number_format]
+core = false
+values = [
+  { id = "plain", text = "1234.56" },
+  { id = "thousands", text = "1,234.56" },
+  { id = "european", text = "1.234,56" },
+  { id = "symbol", text = "$1,234.56 or EUR 1.234,56" },
+  { id = "parentheses", text = "(1,234.56) meaning negative" },
+  { id = "text_number", text = "Numbers stored as text with spaces" },
+]
+
+[B.currency_placement]
+core = false
+values = [
+  { id = "column", text = "Currency in its own column" },
+  { id = "in_amount", text = "Currency inside the amount text" },
+  { id = "implicit", text = "No currency, one currency assumed" },
+]
+
+# ---------------------------------------------------------------- C. PDF extraction
+[C]
+title = "PDF invoice extraction"
+golden = "The true invoice lines and total from the generator"
+
+[C.source_quality]
+core = false
+values = [
+  { id = "digital", text = "Digital text PDF" },
+  { id = "clean_scan", text = "Clean scan" },
+  { id = "skewed", text = "Scan rotated a few degrees" },
+  { id = "low_res", text = "Low resolution scan" },
+  { id = "annotated", text = "Scan with a handwritten note on it" },
+]
+
+[C.layout]
+core = false
+values = [
+  { id = "one_table", text = "One ruled table" },
+  { id = "multi_page", text = "Table continues across pages" },
+  { id = "no_rules", text = "Table without ruling lines" },
+  { id = "no_prices", text = "Lines without prices" },
+  { id = "discount_tax", text = "Discount and tax rows after the lines" },
+  { id = "no_total", text = "No invoice total printed" },
+]
+
+[C.currency_language]
+core = false
+values = [
+  { id = "usd", text = "USD, English" },
+  { id = "other_symbol", text = "Another currency symbol" },
+  { id = "accented", text = "Accented supplier and item text" },
+]
+
+# ---------------------------------------------------------------- D. Supplier grouping
+[D]
+title = "Supplier name grouping"
+golden = "The true supplier each raw name belongs to, and whether a merge is expected, refused or sent to review"
+
+[D.pair_kind]
+core = true
+values = [
+  { id = "case", text = "Same supplier: capitalisation differs" },
+  { id = "punctuation", text = "Same supplier: punctuation and spacing differ" },
+  { id = "legal_suffix", text = "Same supplier: Ltd / Inc / GmbH / LLC present or absent" },
+  { id = "and_symbol", text = "Same supplier: & versus and" },
+  { id = "abbreviation", text = "Same supplier: Intl, Mfg, Corp, Svcs" },
+  { id = "typo", text = "Same supplier: one or two typos" },
+  { id = "word_order", text = "Same supplier: words reordered" },
+  { id = "trailing_city", text = "Same supplier: location appended" },
+  { id = "accents", text = "Same supplier: accents differ" },
+  { id = "dba", text = "Same supplier: trading name versus registered name" },
+  { id = "acronym", text = "Same supplier: acronym versus full name" },
+  { id = "shared_word", text = "Different suppliers sharing a distinctive word" },
+  { id = "same_name_other_country", text = "Different suppliers, same name, different country" },
+  { id = "parent_subsidiary", text = "Parent and subsidiary, treated as separate" },
+  { id = "similar_same_category", text = "Different suppliers, similar names, same category" },
+]
+
+[D.prior_decision]
+core = true
+values = [
+  { id = "none", text = "No earlier user decision" },
+  { id = "user_merged", text = "User earlier merged them (must stay merged)" },
+  { id = "user_split", text = "User earlier split them (must stay apart)" },
+]
+
+[D.country_info]
+core = false
+values = [
+  { id = "absent", text = "No country information" },
+  { id = "same", text = "Same country on both" },
+  { id = "different", text = "Different countries" },
+]
+
+[D.volume]
+core = false
+values = [
+  { id = "single", text = "One line per name" },
+  { id = "many", text = "Many lines per name, uneven" },
+]
+
+# ---------------------------------------------------------------- E. Classification
+[E]
+title = "Spend classification"
+golden = "The true leaf category, plus any acceptable alternatives, and whether review is expected"
+
+[E.description_type]
+core = true
+values = [
+  { id = "clear", text = "Clear item name" },
+  { id = "generic", text = "Generic: misc supplies, general items" },
+  { id = "sku_only", text = "A code or SKU with no words" },
+  { id = "abbreviation", text = "Heavy abbreviation: VFD, PPE, MRO" },
+  { id = "very_short", text = "One word" },
+  { id = "long", text = "A long sentence with several things" },
+  { id = "two_languages", text = "Mixed language" },
+  { id = "service_vs_goods", text = "Could be a service or a good" },
+  { id = "supplier_conflict", text = "Item unlike what this supplier usually sells" },
+  { id = "off_taxonomy", text = "Something the taxonomy has no home for" },
+]
+
+[E.depth]
+core = true
+values = [
+  { id = "l1", text = "Item belongs under a level 1 area only roughly" },
+  { id = "l2", text = "Item clearly fits a level 2 group" },
+  { id = "l3", text = "Item clearly fits one leaf category" },
+]
+
+[E.prior_knowledge]
+core = false
+values = [
+  { id = "nothing", text = "Nothing known" },
+  { id = "rule", text = "A user rule applies" },
+  { id = "cache", text = "Seen before, cached" },
+  { id = "correction", text = "A user correction exists for it" },
+]
+
+[E.supplier_context]
+core = false
+values = [
+  { id = "matching", text = "Supplier's business matches the item" },
+  { id = "absent", text = "No supplier information" },
+  { id = "misleading", text = "Supplier's business points elsewhere" },
+]

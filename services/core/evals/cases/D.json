@@ -1,0 +1,407 @@
+[
+ {
+  "id": "D-001",
+  "coordinates": {
+   "pair_kind": "case",
+   "prior_decision": "none",
+   "country_info": "absent",
+   "volume": "single"
+  }
+ },
+ {
+  "id": "D-002",
+  "coordinates": {
+   "pair_kind": "case",
+   "prior_decision": "user_merged",
+   "country_info": "same",
+   "volume": "many"
+  }
+ },
+ {
+  "id": "D-003",
+  "coordinates": {
+   "pair_kind": "case",
+   "prior_decision": "user_split",
+   "country_info": "different",
+   "volume": "single"
+  }
+ },
+ {
+  "id": "D-004",
+  "coordinates": {
+   "pair_kind": "punctuation",
+   "prior_decision": "none",
+   "country_info": "same",
+   "volume": "many"
+  }
+ },
+ {
+  "id": "D-005",
+  "coordinates": {
+   "pair_kind": "punctuation",
+   "prior_decision": "user_merged",
+   "country_info": "different",
+   "volume": "single"
+  }
+ },
+ {
+  "id": "D-006",
+  "coordinates": {
+   "pair_kind": "punctuation",
+   "prior_decision": "user_split",
+   "country_info": "absent",
+   "volume": "many"
+  }
+ },
+ {
+  "id": "D-007",
+  "coordinates": {
+   "pair_kind": "legal_suffix",
+   "prior_decision": "none",
+   "country_info": "different",
+   "volume": "many"
+  }
+ },
+ {
+  "id": "D-008",
+  "coordinates": {
+   "pair_kind": "legal_suffix",
+   "prior_decision": "user_merged",
+   "country_info": "absent",
+   "volume": "single"
+  }
+ },
+ {
+  "id": "D-009",
+  "coordinates": {
+   "pair_kind": "legal_suffix",
+   "prior_decision": "user_split",
+   "country_info": "same",
+   "volume": "single"
+  }
+ },
+ {
+  "id": "D-010",
+  "coordinates": {
+   "pair_kind": "and_symbol",
+   "prior_decision": "none",
+   "country_info": "absent",
+   "volume": "many"
+  }
+ },
+ {
+  "id": "D-011",
+  "coordinates": {
+   "pair_kind": "and_symbol",
+   "prior_decision": "user_merged",
+   "country_info": "same",
+   "volume": "single"
+  }
+ },
+ {
+  "id": "D-012",
+  "coordinates": {
+   "pair_kind": "and_symbol",
+   "prior_decision": "user_split",
+   "country_info": "different",
+   "volume": "many"
+  }
+ },
+ {
+  "id": "D-013",
+  "coordinates": {
+   "pair_kind": "abbreviation",
+   "prior_decision": "none",
+   "country_info": "absent",
+   "volume": "single"
+  }
+ },
+ {
+  "id": "D-014",
+  "coordinates": {
+   "pair_kind": "abbreviation",
+   "prior_decision": "user_merged",
+   "country_info": "same",
+   "volume": "many"
+  }
+ },
+ {
+  "id": "D-015",
+  "coordinates": {
+   "pair_kind": "abbreviation",
+   "prior_decision": "user_split",
+   "country_info": "different",
+   "volume": "single"
+  }
+ },
+ {
+  "id": "D-016",
+  "coordinates": {
+   "pair_kind": "typo",
+   "prior_decision": "none",
+   "country_info": "absent",
+   "volume": "many"
+  }
+ },
+ {
+  "id": "D-017",
+  "coordinates": {
+   "pair_kind": "typo",
+   "prior_decision": "user_merged",
+   "country_info": "same",
+   "volume": "single"
+  }
+ },
+ {
+  "id": "D-018",
+  "coordinates": {
+   "pair_kind": "typo",
+   "prior_decision": "user_split",
+   "country_info": "different",
+   "volume": "many"
+  }
+ },
+ {
+  "id": "D-019",
+  "coordinates": {
+   "pair_kind": "word_order",
+   "prior_decision": "none",
+   "country_info": "absent",
+   "volume": "single"
+  }
+ },
+ {
+  "id": "D-020",
+  "coordinates": {
+   "pair_kind": "word_order",
+   "prior_decision": "user_merged",
+   "country_info": "same",
+   "volume": "many"
+  }
+ },
+ {
+  "id": "D-021",
+  "coordinates": {
+   "pair_kind": "word_order",
+   "prior_decision": "user_split",
+   "country_info": "different",
+   "volume": "single"
+  }
+ },
+ {
+  "id": "D-022",
+  "coordinates": {
+   "pair_kind": "trailing_city",
+   "prior_decision": "none",
+   "country_info": "absent",
+   "volume": "many"
+  }
+ },
+ {
+  "id": "D-023",
+  "coordinates": {
+   "pair_kind": "trailing_city",
+   "prior_decision": "user_merged",
+   "country_info": "same",
+   "volume": "single"
+  }
+ },
+ {
+  "id": "D-024",
+  "coordinates": {
+   "pair_kind": "trailing_city",
+   "prior_decision": "user_split",
+   "country_info": "different",
+   "volume": "many"
+  }
+ },
+ {
+  "id": "D-025",
+  "coordinates": {
+   "pair_kind": "accents",
+   "prior_decision": "none",
+   "country_info": "absent",
+   "volume": "single"
+  }
+ },
+ {
+  "id": "D-026",
+  "coordinates": {
+   "pair_kind": "accents",
+   "prior_decision": "user_merged",
+   "country_info": "same",
+   "volume": "many"
+  }
+ },
+ {
+  "id": "D-027",
+  "coordinates": {
+   "pair_kind": "accents",
+   "prior_decision": "user_split",
+   "country_info": "different",
+   "volume": "single"
+  }
+ },
+ {
+  "id": "D-028",
+  "coordinates": {
+   "pair_kind": "dba",
+   "prior_decision": "none",
+   "country_info": "absent",
+   "volume": "many"
+  }
+ },
+ {
+  "id": "D-029",
+  "coordinates": {
+   "pair_kind": "dba",
+   "prior_decision": "user_merged",
+   "country_info": "same",
+   "volume": "single"
+  }
+ },
+ {
+  "id": "D-030",
+  "coordinates": {
+   "pair_kind": "dba",
+   "prior_decision": "user_split",
+   "country_info": "different",
+   "volume": "many"
+  }
+ },
+ {
+  "id": "D-031",
+  "coordinates": {
+   "pair_kind": "acronym",
+   "prior_decision": "none",
+   "country_info": "absent",
+   "volume": "single"
+  }
+ },
+ {
+  "id": "D-032",
+  "coordinates": {
+   "pair_kind": "acronym",
+   "prior_decision": "user_merged",
+   "country_info": "same",
+   "volume": "many"
+  }
+ },
+ {
+  "id": "D-033",
+  "coordinates": {
+   "pair_kind": "acronym",
+   "prior_decision": "user_split",
+   "country_info": "different",
+   "volume": "single"
+  }
+ },
+ {
+  "id": "D-034",
+  "coordinates": {
+   "pair_kind": "shared_word",
+   "prior_decision": "none",
+   "country_info": "absent",
+   "volume": "many"
+  }
+ },
+ {
+  "id": "D-035",
+  "coordinates": {
+   "pair_kind": "shared_word",
+   "prior_decision": "user_merged",
+   "country_info": "same",
+   "volume": "single"
+  }
+ },
+ {
+  "id": "D-036",
+  "coordinates": {
+   "pair_kind": "shared_word",
+   "prior_decision": "user_split",
+   "country_info": "different",
+   "volume": "many"
+  }
+ },
+ {
+  "id": "D-037",
+  "coordinates": {
+   "pair_kind": "same_name_other_country",
+   "prior_decision": "none",
+   "country_info": "absent",
+   "volume": "single"
+  }
+ },
+ {
+  "id": "D-038",
+  "coordinates": {
+   "pair_kind": "same_name_other_country",
+   "prior_decision": "user_merged",
+   "country_info": "same",
+   "volume": "many"
+  }
+ },
+ {
+  "id": "D-039",
+  "coordinates": {
+   "pair_kind": "same_name_other_country",
+   "prior_decision": "user_split",
+   "country_info": "different",
+   "volume": "single"
+  }
+ },
+ {
+  "id": "D-040",
+  "coordinates": {
+   "pair_kind": "parent_subsidiary",
+   "prior_decision": "none",
+   "country_info": "absent",
+   "volume": "many"
+  }
+ },
+ {
+  "id": "D-041",
+  "coordinates": {
+   "pair_kind": "parent_subsidiary",
+   "prior_decision": "user_merged",
+   "country_info": "same",
+   "volume": "single"
+  }
+ },
+ {
+  "id": "D-042",
+  "coordinates": {
+   "pair_kind": "parent_subsidiary",
+   "prior_decision": "user_split",
+   "country_info": "different",
+   "volume": "many"
+  }
+ },
+ {
+  "id": "D-043",
+  "coordinates": {
+   "pair_kind": "similar_same_category",
+   "prior_decision": "none",
+   "country_info": "absent",
+   "volume": "single"
+  }
+ },
+ {
+  "id": "D-044",
+  "coordinates": {
+   "pair_kind": "similar_same_category",
+   "prior_decision": "user_merged",
+   "country_info": "same",
+   "volume": "many"
+  }
+ },
+ {
+  "id": "D-045",
+  "coordinates": {
+   "pair_kind": "similar_same_category",
+   "prior_decision": "user_split",
+   "country_info": "different",
+   "volume": "single"
+  }
+ }
+]

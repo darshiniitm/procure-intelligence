@@ -1,0 +1,242 @@
+[
+ {
+  "id": "C-001",
+  "coordinates": {
+   "source_quality": "digital",
+   "layout": "one_table",
+   "currency_language": "usd"
+  }
+ },
+ {
+  "id": "C-002",
+  "coordinates": {
+   "layout": "discount_tax",
+   "currency_language": "accented",
+   "source_quality": "clean_scan"
+  }
+ },
+ {
+  "id": "C-003",
+  "coordinates": {
+   "layout": "discount_tax",
+   "currency_language": "other_symbol",
+   "source_quality": "skewed"
+  }
+ },
+ {
+  "id": "C-004",
+  "coordinates": {
+   "layout": "discount_tax",
+   "currency_language": "usd",
+   "source_quality": "low_res"
+  }
+ },
+ {
+  "id": "C-005",
+  "coordinates": {
+   "layout": "multi_page",
+   "currency_language": "accented",
+   "source_quality": "annotated"
+  }
+ },
+ {
+  "id": "C-006",
+  "coordinates": {
+   "layout": "multi_page",
+   "currency_language": "other_symbol",
+   "source_quality": "digital"
+  }
+ },
+ {
+  "id": "C-007",
+  "coordinates": {
+   "layout": "multi_page",
+   "currency_language": "usd",
+   "source_quality": "clean_scan"
+  }
+ },
+ {
+  "id": "C-008",
+  "coordinates": {
+   "layout": "no_prices",
+   "currency_language": "accented",
+   "source_quality": "skewed"
+  }
+ },
+ {
+  "id": "C-009",
+  "coordinates": {
+   "layout": "no_prices",
+   "currency_language": "other_symbol",
+   "source_quality": "low_res"
+  }
+ },
+ {
+  "id": "C-010",
+  "coordinates": {
+   "layout": "no_prices",
+   "currency_language": "usd",
+   "source_quality": "annotated"
+  }
+ },
+ {
+  "id": "C-011",
+  "coordinates": {
+   "layout": "no_rules",
+   "currency_language": "accented",
+   "source_quality": "digital"
+  }
+ },
+ {
+  "id": "C-012",
+  "coordinates": {
+   "layout": "no_rules",
+   "currency_language": "other_symbol",
+   "source_quality": "clean_scan"
+  }
+ },
+ {
+  "id": "C-013",
+  "coordinates": {
+   "layout": "no_rules",
+   "currency_language": "usd",
+   "source_quality": "skewed"
+  }
+ },
+ {
+  "id": "C-014",
+  "coordinates": {
+   "layout": "no_total",
+   "currency_language": "accented",
+   "source_quality": "low_res"
+  }
+ },
+ {
+  "id": "C-015",
+  "coordinates": {
+   "layout": "no_total",
+   "currency_language": "other_symbol",
+   "source_quality": "annotated"
+  }
+ },
+ {
+  "id": "C-016",
+  "coordinates": {
+   "layout": "no_total",
+   "currency_language": "usd",
+   "source_quality": "digital"
+  }
+ },
+ {
+  "id": "C-017",
+  "coordinates": {
+   "layout": "one_table",
+   "currency_language": "accented",
+   "source_quality": "clean_scan"
+  }
+ },
+ {
+  "id": "C-018",
+  "coordinates": {
+   "layout": "one_table",
+   "currency_language": "other_symbol",
+   "source_quality": "skewed"
+  }
+ },
+ {
+  "id": "C-019",
+  "coordinates": {
+   "source_quality": "annotated",
+   "layout": "discount_tax",
+   "currency_language": "usd"
+  }
+ },
+ {
+  "id": "C-020",
+  "coordinates": {
+   "source_quality": "annotated",
+   "layout": "no_rules",
+   "currency_language": "other_symbol"
+  }
+ },
+ {
+  "id": "C-021",
+  "coordinates": {
+   "source_quality": "annotated",
+   "layout": "one_table",
+   "currency_language": "accented"
+  }
+ },
+ {
+  "id": "C-022",
+  "coordinates": {
+   "source_quality": "clean_scan",
+   "layout": "no_prices",
+   "currency_language": "usd"
+  }
+ },
+ {
+  "id": "C-023",
+  "coordinates": {
+   "source_quality": "clean_scan",
+   "layout": "no_total",
+   "currency_language": "other_symbol"
+  }
+ },
+ {
+  "id": "C-024",
+  "coordinates": {
+   "source_quality": "digital",
+   "layout": "discount_tax",
+   "currency_language": "accented"
+  }
+ },
+ {
+  "id": "C-025",
+  "coordinates": {
+   "source_quality": "digital",
+   "layout": "no_prices",
+   "currency_language": "usd"
+  }
+ },
+ {
+  "id": "C-026",
+  "coordinates": {
+   "source_quality": "low_res",
+   "layout": "multi_page",
+   "currency_language": "other_symbol"
+  }
+ },
+ {
+  "id": "C-027",
+  "coordinates": {
+   "source_quality": "low_res",
+   "layout": "no_rules",
+   "currency_language": "accented"
+  }
+ },
+ {
+  "id": "C-028",
+  "coordinates": {
+   "source_quality": "low_res",
+   "layout": "one_table",
+   "currency_language": "usd"
+  }
+ },
+ {
+  "id": "C-029",
+  "coordinates": {
+   "source_quality": "skewed",
+   "layout": "multi_page",
+   "currency_language": "other_symbol"
+  }
+ },
+ {
+  "id": "C-030",
+  "coordinates": {
+   "source_quality": "skewed",
+   "layout": "no_total",
+   "currency_language": "accented"
+  }
+ }
+]
