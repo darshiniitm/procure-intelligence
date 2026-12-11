@@ -48,6 +48,7 @@ services:
       OLLAMA_HOST: "${OLLAMA_HOST:-https://ollama.com}"
       OLLAMA_API_KEY: "${OLLAMA_API_KEY:-}"
       LLM_MODEL_FAST: "${LLM_MODEL_FAST:-}"
+      LLM_TIMEOUT_S: "${LLM_TIMEOUT_S:-60}"
       LLM_MODEL_STRONG: "${LLM_MODEL_STRONG:-}"
       EMBED_MODEL: "${EMBED_MODEL:-}"
     volumes: [files:/data/files]

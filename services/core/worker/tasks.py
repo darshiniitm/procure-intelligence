@@ -11,13 +11,13 @@ from core.llm.client import LLMClient, build_default_client
 from core.llm.recorder import db_recorder
 from core.queue import QUEUE
 from core.storage import get_storage
+from core.suppliers.normalize import normalize_suppliers
 
 log = logging.getLogger(__name__)
 
 
 def _llm_or_none(recorder: Any) -> LLMClient | None:
-    s = get_settings()
-    if not (s.ollama_api_key and s.llm_model_strong):
+    if not get_settings().llm_model_strong:
         return None
     return build_default_client(recorder)
 
@@ -45,6 +45,7 @@ def run_pdf(tenant_id: str, file_id: str, user_id: str, extractor: Any = None) -
             flagged = stats["low_confidence"] or stats["failed_pages"] or stats["total_mismatch"]
             service.set_status(conn, file_id, "needs_review" if flagged else "done")
             service.finish_job(conn, job, True, stats)
+        run_normalize(tenant_id)
     except Exception as e:
         log.exception("pdf import failed")
         with tenant_conn(tenant_id) as conn:
@@ -86,6 +87,7 @@ def run_import(tenant_id: str, file_id: str, user_id: str) -> None:
             review = stats["rows_skipped"].get("no_amount")
             service.set_status(conn, file_id, "needs_review" if review else "done")
             service.finish_job(conn, job, True, stats)
+        run_normalize(tenant_id)
     except Exception as e:
         log.exception("import failed")
         with tenant_conn(tenant_id) as conn:
@@ -93,6 +95,17 @@ def run_import(tenant_id: str, file_id: str, user_id: str) -> None:
             service.finish_job(conn, job, False, {}, f"{type(e).__name__}: {e}"[:500])
 
 
+def run_normalize(tenant_id: str) -> None:
+    """Group supplier name variants. Never raises into the caller's import: failures are logged."""
+    try:
+        with tenant_conn(tenant_id) as conn:
+            stats = normalize_suppliers(conn, _llm_or_none(db_recorder(conn)))
+        log.info("supplier normalization: %s", stats)
+    except Exception:
+        log.exception("supplier normalization failed")
+
+
 def register(app: procrastinate.App) -> None:
     app.task(name="analyze_file", queue=QUEUE)(run_analyze)
     app.task(name="import_file", queue=QUEUE)(run_import)
+    app.task(name="normalize_suppliers", queue=QUEUE)(run_normalize)

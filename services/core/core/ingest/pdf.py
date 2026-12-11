@@ -6,7 +6,7 @@ import tempfile
 from dataclasses import dataclass
 from typing import BinaryIO, Protocol
 
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, field_validator
 
 from core.llm.client import LLMClient
 from core.llm.prompt_loader import load_prompt
@@ -76,6 +76,12 @@ class ExtractedLine(BaseModel):
     po_number: str | None = None
     confidence: float = Field(ge=0, le=1)
     source_text: str | None = None
+
+    @field_validator("quantity", "unit_price", mode="after")
+    @classmethod
+    def _negative_means_unknown(cls, v: float | None) -> float | None:
+        # Some models emit -1 for an unreadable value instead of null.
+        return None if v is not None and v < 0 else v
 
 
 class ExtractedPage(BaseModel):

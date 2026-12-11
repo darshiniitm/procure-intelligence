@@ -59,6 +59,9 @@ export default function Home() {
       <a href="/uploads" className="mb-4 block underline">
         Spend files
       </a>
+      <a href="/suppliers" className="mb-4 block underline">
+        Suppliers
+      </a>
       <h2 className="mb-2 font-medium">Members</h2>
       <ul className="mb-6">
         {members.map((m) => (
