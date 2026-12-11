@@ -4,6 +4,7 @@ from typing import Any
 import procrastinate
 from sqlalchemy import text
 
+from core.classify.classifier import classify_lines
 from core.config import get_settings
 from core.db.tenant import tenant_conn
 from core.ingest import service
@@ -45,7 +46,7 @@ def run_pdf(tenant_id: str, file_id: str, user_id: str, extractor: Any = None) -
             flagged = stats["low_confidence"] or stats["failed_pages"] or stats["total_mismatch"]
             service.set_status(conn, file_id, "needs_review" if flagged else "done")
             service.finish_job(conn, job, True, stats)
-        run_normalize(tenant_id)
+        run_pipeline(tenant_id)
     except Exception as e:
         log.exception("pdf import failed")
         with tenant_conn(tenant_id) as conn:
@@ -87,7 +88,7 @@ def run_import(tenant_id: str, file_id: str, user_id: str) -> None:
             review = stats["rows_skipped"].get("no_amount")
             service.set_status(conn, file_id, "needs_review" if review else "done")
             service.finish_job(conn, job, True, stats)
-        run_normalize(tenant_id)
+        run_pipeline(tenant_id)
     except Exception as e:
         log.exception("import failed")
         with tenant_conn(tenant_id) as conn:
@@ -105,7 +106,23 @@ def run_normalize(tenant_id: str) -> None:
         log.exception("supplier normalization failed")
 
 
+def run_classify(tenant_id: str) -> None:
+    """Classify unclassified lines. Never raises into the caller's import: failures are logged."""
+    try:
+        with tenant_conn(tenant_id) as conn:
+            stats = classify_lines(conn, _llm_or_none(db_recorder(conn)))
+        log.info("classification: %s", stats)
+    except Exception:
+        log.exception("classification failed")
+
+
+def run_pipeline(tenant_id: str) -> None:
+    run_normalize(tenant_id)
+    run_classify(tenant_id)
+
+
 def register(app: procrastinate.App) -> None:
     app.task(name="analyze_file", queue=QUEUE)(run_analyze)
     app.task(name="import_file", queue=QUEUE)(run_import)
     app.task(name="normalize_suppliers", queue=QUEUE)(run_normalize)
+    app.task(name="classify_lines", queue=QUEUE)(run_classify)

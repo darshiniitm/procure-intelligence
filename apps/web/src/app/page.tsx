@@ -62,6 +62,9 @@ export default function Home() {
       <a href="/suppliers" className="mb-4 block underline">
         Suppliers
       </a>
+      <a href="/review" className="mb-4 block underline">
+        Classification review
+      </a>
       <h2 className="mb-2 font-medium">Members</h2>
       <ul className="mb-6">
         {members.map((m) => (

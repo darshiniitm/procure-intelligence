@@ -1,0 +1,86 @@
+code,name,level,parent_code
+10,Raw Materials,1,
+10.10,Metals,2,10
+10.10.10,Steel & Iron,3,10.10
+10.10.20,Aluminium & Non-ferrous,3,10.10
+10.20,Plastics & Chemicals,2,10
+10.20.10,Plastic Resins,3,10.20
+10.20.20,Industrial Chemicals,3,10.20
+10.30,Other Raw Materials,2,10
+10.30.10,Wood & Paper,3,10.30
+10.30.20,Textiles,3,10.30
+20,Components & Parts,1,
+20.10,Fasteners & Hardware,2,20
+20.10.10,"Bolts, Nuts & Screws",3,20.10
+20.10.20,Bearings & Seals,3,20.10
+20.20,Electrical & Electronic Components,2,20
+20.20.10,Cables & Wiring,3,20.20
+20.20.20,Electronic Components,3,20.20
+20.30,Mechanical Components,2,20
+20.30.10,Motors & Pumps,3,20.30
+20.30.20,Valves & Fittings,3,20.30
+30,Packaging,1,
+30.10,Primary Packaging,2,30
+30.10.10,Bottles & Containers,3,30.10
+30.10.20,Labels & Film,3,30.10
+30.20,Secondary Packaging,2,30
+30.20.10,Corrugated Boxes,3,30.20
+30.20.20,Pallets & Wrap,3,30.20
+40,"Maintenance, Repair & Operations",1,
+40.10,Tools & Equipment,2,40
+40.10.10,Hand & Power Tools,3,40.10
+40.10.20,Safety Equipment (PPE),3,40.10
+40.20,Maintenance Supplies,2,40
+40.20.10,Lubricants & Greases,3,40.20
+40.20.20,Cleaning & Janitorial Supplies,3,40.20
+40.30,Repair Services,2,40
+40.30.10,Equipment Repair,3,40.30
+40.30.20,Calibration & Testing,3,40.30
+50,Logistics & Transportation,1,
+50.10,Freight,2,50
+50.10.10,Road Freight,3,50.10
+50.10.20,Ocean & Air Freight,3,50.10
+50.20,Warehousing & Courier,2,50
+50.20.10,Warehousing,3,50.20
+50.20.20,Courier & Parcel,3,50.20
+60,Energy & Utilities,1,
+60.10,Fuel,2,60
+60.10.10,Diesel & Petrol,3,60.10
+60.10.20,Natural Gas & LPG,3,60.10
+60.20,Power & Water,2,60
+60.20.10,Electricity,3,60.20
+60.20.20,Water & Waste,3,60.20
+70,IT & Telecom,1,
+70.10,Software,2,70
+70.10.10,SaaS Subscriptions,3,70.10
+70.10.20,Software Licences,3,70.10
+70.20,Hardware,2,70
+70.20.10,Computers & Laptops,3,70.20
+70.20.20,Networking Equipment,3,70.20
+70.30,Telecom & IT Services,2,70
+70.30.10,Mobile & Internet,3,70.30
+70.30.20,IT Support & Consulting,3,70.30
+80,Professional Services,1,
+80.10,Consulting & Legal,2,80
+80.10.10,Management Consulting,3,80.10
+80.10.20,Legal Services,3,80.10
+80.20,Finance & HR Services,2,80
+80.20.10,Audit & Accounting,3,80.20
+80.20.20,Recruitment & Staffing,3,80.20
+80.30,Insurance,2,80
+80.30.10,Insurance,3,80.30
+90,Facilities & Office,1,
+90.10,Office,2,90
+90.10.10,Office Supplies,3,90.10
+90.10.20,Furniture,3,90.10
+90.20,Facilities,2,90
+90.20.10,Rent & Leasing,3,90.20
+90.20.20,Security Services,3,90.20
+90.20.30,Facility Cleaning Services,3,90.20
+95,Marketing & Travel,1,
+95.10,Marketing,2,95
+95.10.10,Advertising & Media,3,95.10
+95.10.20,Events & Printing,3,95.10
+95.20,Travel,2,95
+95.20.10,Air Travel,3,95.20
+95.20.20,Hotels & Accommodation,3,95.20

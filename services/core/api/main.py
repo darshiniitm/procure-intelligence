@@ -1,7 +1,7 @@
 from fastapi import FastAPI, Response
 from sqlalchemy import text
 
-from api.routers import files, suppliers, tenant
+from api.routers import classification, files, suppliers, tenant
 from core.config import get_settings
 from core.db.heartbeat import latest_beat_age_s
 from core.db.session import get_engine
@@ -10,6 +10,7 @@ app = FastAPI(title="Procure Intelligence API")
 app.include_router(tenant.router)
 app.include_router(files.router)
 app.include_router(suppliers.router)
+app.include_router(classification.router)
 
 
 @app.get("/health")

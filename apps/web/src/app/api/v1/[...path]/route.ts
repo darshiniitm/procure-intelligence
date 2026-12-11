@@ -18,4 +18,4 @@ async function proxy(req: Request, { params }: { params: Promise<{ path: string[
   });
 }
 
-export { proxy as GET, proxy as POST, proxy as PATCH };
+export { proxy as GET, proxy as POST, proxy as PATCH, proxy as DELETE };

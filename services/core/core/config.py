@@ -13,6 +13,8 @@ class Settings(BaseSettings):
     llm_model_fast: str = ""
     llm_model_strong: str = ""
     embed_model: str = ""
+    classify_threshold: float = 0.7
+    classify_batch: int = 25
     supplier_merge_threshold: float = 0.92
     supplier_grey_low: float = 0.78  # calibrated for embeddinggemma
     llm_timeout_s: float = 60.0
